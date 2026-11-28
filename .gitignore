@@ -7,10 +7,5 @@ venv/
 .env
 
 # Crawler databases and local run outputs
-/data/raw/*.sqlite3
-/data/raw/new_trial/
-/data/raw/optional_specs_test_*/
-/data/raw/price_brand_test_*/
-/data/raw/refresh_test/
-/data/raw/used_trial/
-/data/thegioididong/
+/data/collection/
+/data/processed/script
