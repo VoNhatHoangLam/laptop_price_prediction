@@ -1,0 +1,33 @@
+﻿orig_row_index,price_vnd,brand,cpu_model,cpu_model_normalized,ram_gb,ssd_gb,hdd_gb,gpu_model,gpu_model_normalized,screen_size_in,screen_width_px,screen_height_px,condition_type,cosmetic_condition,cosmetic_condition_group,drop_stage,drop_reason_code,drop_reason_detail
+3772,16980000,Dell,,,,,,,,,,,used,Có trầy xước,scratched,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7204,41990000,Apple,,,,,,,,,5120.0,2880.0,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7205,78990000,Apple,,,,,,,,,5120.0,2880.0,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7207,84990000,Apple,,,,,,,,,5120.0,2880.0,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7208,58990000,Apple,,,,,,,,,5120.0,2880.0,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7212,92990000,Apple,,,,,,,,,5120.0,2880.0,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7213,51990000,Apple,,,,,,,,,5120.0,2880.0,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7214,48990000,Apple,,,,,,,,,5120.0,2880.0,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7218,14990000,MSI,,,,,,,,,,,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7219,46590000,Apple,,,,,,,,,,,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+7254,1389000,Acer,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB,NVIDIA GeForce RTX 5070 Ti,16.0,2560.0,1600.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+7262,1519000,Acer,Intel Core i7-13700H,Intel Core i7-13700H,16.0,512.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,14.0,2880.0,1800.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+7295,1989000,Acer,Intel Core Ultra 7 155H,Intel Core Ultra 7 155H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,14.0,2880.0,1800.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+7377,1990000,ASUS,AMD Ryzen 7 7435HS,AMD Ryzen 7 7435HS,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 Laptop GPU 4GB GDDR6,NVIDIA GeForce RTX 3050,15.6,1920.0,1080.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+7490,1490000,ASUS,Intel Core 5 320,Intel Core 5 320,16.0,512.0,0.0,Intel Graphics,Intel Graphics,14.0,1920.0,1200.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+7498,1490000,ASUS,Intel Core 5 320;,Intel Core 5 320,16.0,512.0,0.0,Intel Graphics tích hợp,Intel Graphics tích hợp,16.0,1920.0,1200.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+7738,1409000,HP,Intel Core Ultra 5 125H,Intel Core Ultra 5 125H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,14.0,1920.0,1200.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+8657,1000000,Lenovo,Intel Core Ultra 5 228V,Intel Core Ultra 5 228V,32.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,14.0,1920.0,1200.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+8726,1000000,Microsoft,Snapdragon X Elite NPU: Qualcomm Hexagon,Snapdragon X Elite NPU: Qualcomm Hexagon,16.0,512.0,0.0,GPU Qualcomm Adreno,GPU Qualcomm Adreno,13.0,2880.0,1920.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+8756,1389000,Acer,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,NVIDIA GeForce RTX2050 4GB,NVIDIA GeForce RTX 2050,15.6,1920.0,1080.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+8910,4490000,Dell,Intel Core i9-13900HX,Intel Core i9-13900HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 4060 8GB GDDR6,NVIDIA GeForce RTX 4060,15.6,1920.0,1080.0,new,,new,PRE_SPLIT,ANOM_HIGH_GPU_LOW_PRICE,Discrete RTX/Blackwell GPU priced below domain floor
+8945,2890000,HP,Intel Core i3-1315U,Intel Core i3-1315U,8.0,256.0,0.0,Intel UHD,Intel UHD,14.0,1920.0,1080.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+9442,2399000,MSI,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 Laptop GPU 6GB GDDR6 powers advanced AI with 194 AI TOPS 1605MHzx Up to Boost Clock 45W Maximum Graphics Power with Dynamic Boost.,NVIDIA GeForce RTX 4050,,1920.0,1080.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+9447,2399000,MSI,Intel Core Ultra 7 251HX,Intel Core Ultra 7 251HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Laptop 12GB GDDR7,NVIDIA GeForce RTX 5070,,2560.0,1600.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+9771,1990000,ASUS,AMD Ryzen AI 9 HX 370 2,AMD Ryzen AI 9 HX 370,12.0,1024.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7 Turbo mode: 1737MHz at 90W,NVIDIA GeForce RTX 5060,,2880.0,1800.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+9774,1990000,ASUS,Intel Core Ultra 9 285H,Intel Core Ultra 9 285H,12.0,1024.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7 ROG Boost: 1737MHz at 105W,NVIDIA GeForce RTX 5060,,2560.0,1600.0,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+9993,4490000,Dell,AMD Ryzen 7 6800H,AMD Ryzen 7 6800H,16.0,,,NVIDIA GeForce RTX 3060 6GB GDDR6,NVIDIA GeForce RTX 3060,,1920.0,1080.0,new,,new,PRE_SPLIT,ANOM_HIGH_GPU_LOW_PRICE,Discrete RTX/Blackwell GPU priced below domain floor
+10134,1190000,Lenovo,,,,,,,,,,,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+10135,12700000,Lenovo,,,,,,,,,,,new,,new,PRE_SPLIT,ANOM_EMPTY_HARDWARE_SPECS,All 5 primary hardware spec columns are NaN
+12935,4000000,Lenovo,Ryzen 9,Ryzen 9,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070,NVIDIA GeForce RTX 5070,16.0,2560.0,1600.0,used,,unknown_used,PRE_SPLIT,ANOM_HIGH_GPU_LOW_PRICE,Discrete RTX/Blackwell GPU priced below domain floor
+15728,2900000,HP,AMD,AMD,8.0,128.0,0.0,,,15.6,,,new,,new,PRE_SPLIT,ANOM_NEW_BELOW_HARD_FLOOR,"condition_type=='new' with price_vnd < 3,000,000 VND"
+16017,4900000,Apple,M1,Apple M1,8.0,256.0,0.0,,,15.0,,,used,,unknown_used,PRE_SPLIT,ANOM_MODERN_CPU_LOW_PRICE,Modern premium CPU priced below domain floor
