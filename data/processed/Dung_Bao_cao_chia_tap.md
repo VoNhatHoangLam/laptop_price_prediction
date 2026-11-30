@@ -170,6 +170,7 @@ flowchart LR
 
 ## 6. Cổng Kiểm Chứng Tự Động & Hướng Dẫn Tích Hợp Downstream   
 - **16/16 Data Contract Assertions (`src/validate_contract.py`):** **PASS** (bảo toàn dòng `16,971`, khớp sổ cái dị thường `32`, đúng `35` cột không chứa cột cấm, `0` NaN/Inf, `0` overlap `spec_group_id`, `0` đảo màn hình, tỷ lệ chia `70/15/15`, lệch `condition_type < 2%`, `KS < 0.03`, bảo toàn workstation `≥ 150M`, nhất quán `cosmetic`, triệt tiêu lỗi `Apple M*`, nhất quán lưu trữ/VRAM, bất biến từ vựng Train-only và phạm vi `fit` trên `11,597` dòng Train).
+- ** LƯU Ý KHI TRAIN: KHÔNG ĐƯA CÁC ĐẶC TRƯNG orig_row_index, spec_group_id, price_vnd, log_price_vnd VÀO
 
 
 
