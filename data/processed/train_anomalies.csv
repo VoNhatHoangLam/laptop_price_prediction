@@ -1,0 +1,744 @@
+﻿train_row_index,price_vnd,brand,cpu_model,cpu_model_normalized,ram_gb,ssd_gb,hdd_gb,gpu_model,gpu_model_normalized,gpu_vram_gb,screen_size_in,screen_width_px,screen_height_px,condition_type,cosmetic_condition,cosmetic_condition_group,note
+66,29990000,Acer,M1,,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6 (143 AI TOPS),NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3)
+113,222990000,MSI,,,128.0,2048.0,0.0,,,,16.0,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+130,130990000,Apple,M5 Max,Apple M5 Max,48.0,2048.0,0.0,40 nhân GPU,40 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+131,134990000,Apple,M5 Max,Apple M5 Max,48.0,2048.0,0.0,40 nhân GPU,40 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+132,173990000,Apple,M5 Max,Apple M5 Max,64.0,4096.0,0.0,40 nhân GPU,40 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+133,269990000,Apple,M5 Max,Apple M5 Max,128.0,8192.0,0.0,40 nhân GPU,40 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp); Dung lượng SSD cực cao (>= 4 TB)"
+223,71100000,Lenovo,,,32.0,,,,,,14.0,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+226,89990000,Apple,M5,Apple M5,32.0,4096.0,0.0,10 nhân GPU,10 nhân GPU,0.0,13.6,,,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+233,135990000,Apple,M5 Pro,Apple M5 Pro,64.0,4096.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+255,109990000,Acer,Intel Core Ultra 9 290HX,Intel Core Ultra 9 290HX,64.0,,,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+259,181990000,Acer,,,64.0,3072.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,18.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+275,21990000,Acer,Ultra5 115U,Ultra5 115U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+276,21290000,HP,Core 5-120U,Intel Core 5 120U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+277,26990000,Dell,Core 5 120U,Intel Core 5 120U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+278,24990000,ASUS,Ultra 5 225H,Ultra 5 225H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+279,52990000,Apple,M5,Apple M5,16.0,1024.0,0.0,10 nhân GPU,10 nhân GPU,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+280,32490000,Acer,Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,RTX4050 6GB,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+281,27990000,HP,i5-13420H,i5-13420H,16.0,512.0,0.0,RTX 3050 6GB,NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+282,23490000,Acer,Ultra5 115U,Ultra5 115U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+283,32490000,ASUS,Ultra 5 225H,Ultra 5 225H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+428,21999000,Acer,Intel Core Ultra 5 115U,Intel Core Ultra 5 115U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+429,24499000,Acer,Intel Core 5 320,Intel Core 5 320,12.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+430,41490000,ASUS,Intel Core i7 14650HX,Intel Core i7-14650HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7Intel Graphics,NVIDIA GeForce RTX 5050 + Intel Graphics,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+444,111990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+445,150990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+588,140990000,MSI,Intel CoreUltra 9 290HX,Intel CoreUltra 9 290HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+589,37390000,MSI,Intel Core i7-13620H,Intel Core i7-13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+593,110990000,MSI,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+594,133990000,MSI,Intel Core Ultra 9 285HX,Intel Core Ultra 9 285HX,64.0,4096.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB); Dung lượng VRAM cực cao (>= 24 GB)"
+599,114990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+602,109990000,Acer,Intel Core Ultra 9 290HX,Intel Core Ultra 9 290HX,64.0,,,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+608,168590000,Acer,Intel Core Ultra 9 290HX,Intel Core Ultra 9 290HX,64.0,,,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,18.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+621,110990000,ASUS,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,48.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+622,112990000,ASUS,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,48.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+623,123990000,ASUS,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,64.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+625,183990000,ASUS,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,128.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+632,128990000,ASUS,Intel Core Ultra 9 290HX,Intel Core Ultra 9 290HX,32.0,2048.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+640,169990000,ASUS,Intel Core Ultra 9 290HX,Intel Core Ultra 9 290HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+642,114990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+654,154990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+656,110990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+815,126600000,Lenovo,Intel Core Ultra 7 255H,Intel Core Ultra 7 255H,64.0,1024.0,0.0,NVIDIA RTX PRO 2000 Blackwell Generation 8GB GDDR7,NVIDIA RTX PRO 2000 Blackwell Generation 8GB GDDR7,,16.0,1920.0,1200.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+863,120600000,Lenovo,Intel Core Ultra 7 255H,Intel Core Ultra 7 255H,64.0,1024.0,0.0,NVIDIA RTX PRO 2000 Blackwell Generation 8GB GDDR7,NVIDIA RTX PRO 2000 Blackwell Generation 8GB GDDR7,,16.0,1920.0,1200.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+979,121990000,MSI,Intel Core Ultra 9 285HX,Intel Core Ultra 9 285HX,64.0,4096.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+981,184990000,MSI,Intel Core Ultra 9 285HX,Intel Core Ultra 9 285HX,96.0,,,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+996,32990000,Acer,Intel Core 7 230H,Intel Core 7 230H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB GDDR6,NVIDIA GeForce RTX 3050,4.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+997,28990000,Acer,Intel Core 5 205H,Intel Core 5 205H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB GDDR6,NVIDIA GeForce RTX 3050,4.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+998,77990000,Acer,AMD Ryzen AI 9 465,AMD Ryzen AI 9 465,32.0,512.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+999,25990000,Acer,Intel Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB GDDR6,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1000,119990000,Lenovo,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,64.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,15.3,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1005,222990000,MSI,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,128.0,2048.0,0.0,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+1006,17799000,Acer,AMD Ryzen 5 3500U,AMD Ryzen 5 3500U,8.0,512.0,0.0,AMD Radeon Vega Mobile Graphics,AMD Radeon Vega Mobile Graphics,,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1027,21090000,HP,AMD Ryzen 5 7520U,AMD Ryzen 5 7520U,16.0,512.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1028,24990000,Acer,Intel Core 5 320,Intel Core 5 320,12.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1029,27990000,Acer,Intel Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6 142 AI TOPs ) Intel Graphics,NVIDIA GeForce RTX 3050 + Intel Graphics,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1030,25990000,MSI,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,"NVIDIA GeForce RTX 3050 4GB GDDR6 ( 1172.5MHz , 45W , 142 AI TOPs ) Intel Graphics",NVIDIA GeForce RTX 3050 + Intel Graphics,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1031,25990000,Lenovo,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1146,119990000,ASUS,Intel Core Ultra 9-386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,"NVIDIA GeForce RTX 5080 16GB GDDR7 ( 1550MHz , 160W , 1801 AI TOPS ) Intel Graphics",NVIDIA GeForce RTX 5080 + Intel Graphics,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1147,115990000,ASUS,Intel Core Ultra 9-386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7 1334 AI TOPS ) Intel Graphics,NVIDIA GeForce RTX 5080 + Intel Graphics,16.0,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1153,169990000,ASUS,Intel Core Ultra 9-386H,Intel Core Ultra 9 386H,64.0,2048.0,0.0,"NVIDIA GeForce RTX 5090 24GB GDDR7 ( 1647MHz , 135W , 1801 AI TOPS ) Intel Graphics",NVIDIA GeForce RTX 5090 + Intel Graphics,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+1154,139990000,ASUS,Intel Core Ultra 9-290HX,Intel Core Ultra 9 290HX,32.0,2048.0,0.0,"NVIDIA GeForce RTX 5080 16GB GDDR7 ( 1550MHz , 175W , 1334 AI TOPS ) Intel Graphics",NVIDIA GeForce RTX 5080 + Intel Graphics,16.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1161,126690000,Lenovo,Intel Core Ultra 7-255H,Intel Core Ultra 7 255H,32.0,1024.0,0.0,NVIDIA NVIDIA RTX PRO 2000 8GB GDDR7 545 AI TOPS ) Intel Graphics,NVIDIA NVIDIA RTX PRO 2000 8GB GDDR7 545 AI TOPS ) Intel Graphics,,16.0,1920.0,1200.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1225,119990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7 Intel Graphics,NVIDIA GeForce RTX 5080 + Intel Graphics,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1244,115990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7 Intel Graphics,NVIDIA GeForce RTX 5080 + Intel Graphics,16.0,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1321,115000000,Acer,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,"NVIDIA GeForce RTX 5070 Ti với 12 GB GDDR7 VRAM chuyên dụng, hỗ trợ 5888 lõi NVIDIA CUDA",NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1324,52990000,Apple,Apple M5,Apple M5,16.0,1024.0,0.0,GPU 10 lõi Neural Engine 16 lõi,GPU 10 lõi Neural Engine 16 lõi,0.0,14.2,3024.0,1964.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1326,20990000,ASUS,Core 5 320,Intel Core 5 320,8.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1327,28990000,ASUS,Ultra 7 255H,Ultra 7 255H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1328,39890000,HP,AMD Ryzen AI 7 350,AMD Ryzen AI 7 350,32.0,1024.0,0.0,AMD Radeon 860M Graphics,AMD Radeon 860M Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1329,28990000,HP,i5-13420H,i5-13420H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB,NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1330,33990000,MSI,i5 13420H,i5 13420H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR6,NVIDIA GeForce RTX 5050,8.0,15.6,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1331,77990000,Apple,M5 Pro,Apple M5 Pro,24.0,1024.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.2,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1332,37990000,Acer,Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR6,NVIDIA GeForce RTX 5050,8.0,15.6,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1333,30990000,ASUS,Core 5 205H,Intel Core 5 205H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6,NVIDIA GeForce RTX 3050,6.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1334,30990000,ASUS,Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1335,29990000,Acer,M1,,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6 (143 AI TOPS),NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1336,28990000,MSI,i7 13620H,i7 13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1337,21490000,ASUS,AMD Ryzen 5 7520U,AMD Ryzen 5 7520U,16.0,512.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1338,21990000,ASUS,Qualcomm X1-26-100,Qualcomm X1-26-100,16.0,512.0,0.0,Qualcomm Adreno GPU,Qualcomm Adreno,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1339,27890000,ASUS,Ryzen AI 7 445,AMD Ryzen AI 7 445,16.0,512.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1340,23890000,Lenovo,Intel Core i5 13420H,Intel Core i5-13420H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,15.6,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1341,24990000,Lenovo,Intel Core i5 13420H,Intel Core i5-13420H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1342,24490000,HP,AMD Ryzen 5 220,AMD Ryzen 5 220,16.0,512.0,0.0,AMD Radeon 740M Graphics,AMD Radeon 740M Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1343,21290000,HP,Core 5 120U,Intel Core 5 120U,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1344,25490000,HP,Core 7-150U,Intel Core 7 150U,16.0,512.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1345,27990000,HP,Ultra 7 155H,Ultra 7 155H,24.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1346,29990000,Acer,Core 5-210H,Intel Core 5 210H,16.0,512.0,0.0,RTX4050 6GB,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1347,38490000,Acer,i7 13620H,i7 13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR6,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1348,27490000,Acer,Ultra7 155H,Ultra7 155H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1349,34990000,MSI,i7-13620H,i7-13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1350,41990000,MSI,i7 13620H,i7 13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1351,57990000,MSI,Ultra 7 255HX,Ultra 7 255HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1352,19990000,MSI,i5 1334U,i5 1334U,16.0,512.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1353,52590000,Gigabyte,Ryzen AI 9 465,AMD Ryzen AI 9 465,16.0,512.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1354,35990000,Gigabyte,i7 13620H,i7 13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1355,33490000,Apple,M5,Apple M5,16.0,512.0,0.0,8 nhân GPU,8 nhân GPU,0.0,13.6,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1356,37990000,Apple,M5,Apple M5,24.0,512.0,0.0,10 nhân GPU,10 nhân GPU,0.0,13.6,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1357,76990000,Apple,M5 Pro,Apple M5 Pro,24.0,2048.0,0.0,16 nhân GPU,16 nhân GPU,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1358,97990000,Apple,M5 Pro,Apple M5 Pro,48.0,1024.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.2,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1359,89990000,Apple,M5 Pro,Apple M5 Pro,24.0,2048.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.2,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1360,104990000,Apple,M5 Pro,Apple M5 Pro,48.0,2048.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.2,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1361,130990000,Apple,M5 Max,Apple M5 Max,48.0,2048.0,0.0,40 nhân GPU,40 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train"
+1362,134990000,Apple,M5 Max,Apple M5 Max,48.0,2048.0,0.0,40 nhân GPU,40 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train"
+1363,173990000,Apple,M5 Max,Apple M5 Max,64.0,4096.0,0.0,40 nhân GPU,40 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train"
+1364,269990000,Apple,M5 Max,Apple M5 Max,128.0,8192.0,0.0,40 nhân GPU,40 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp); Dung lượng SSD cực cao (>= 4 TB); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train"
+1365,45990000,Apple,M5,Apple M5,24.0,1024.0,0.0,10 nhân GPU,10 nhân GPU,0.0,13.6,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1366,50990000,Apple,M5,Apple M5,32.0,1024.0,0.0,10 nhân GPU,10 nhân GPU,0.0,13.6,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1367,45890000,Apple,M5,Apple M5,16.0,1024.0,0.0,10 nhân GPU,10 nhân GPU,0.0,15.3,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1368,51590000,Apple,M5,Apple M5,24.0,1024.0,0.0,10 nhân GPU,10 nhân GPU,0.0,15.3,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1369,54990000,Apple,M5,Apple M5,32.0,1024.0,0.0,10 nhân GPU,10 nhân GPU,0.0,15.3,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1370,64990000,Apple,M5 Pro,Apple M5 Pro,24.0,1024.0,0.0,16 nhân GPU,16 nhân GPU,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1371,27990000,Dell,i5 1334U,i5 1334U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1372,27490000,Dell,i7-1355U,i7-1355U,16.0,1024.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1373,33990000,Dell,Core 7-150U,Intel Core 7 150U,16.0,1024.0,0.0,Intel Graphics,Intel Graphics,0.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1374,40990000,Dell,Ultra 7 256V,Ultra 7 256V,16.0,1024.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1375,27990000,Dell,Core 5 120U,Intel Core 5 120U,16.0,1024.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1376,46990000,Dell,Core 5 320,Intel Core 5 320,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,13.4,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1377,18490000,Colorful,i5- 12450H,i5- 12450H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1378,18490000,Colorful,i5 12450H,i5 12450H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1379,19690000,Colorful,i5- 13420H,i5- 13420H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1380,24100000,Thunderobot,i5-13420H,i5-13420H,16.0,512.0,0.0,RTX3050 4GB,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1381,18590000,Thunderobot,i5-13420H,i5-13420H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1382,22190000,Thunderobot,Ryzen 7 8745HS,AMD Ryzen 7 8745HS,16.0,512.0,0.0,AMD Radeon 780M Graphics,AMD Radeon 780M Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1383,24290000,ASUS,Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1385,41990000,ASUS,i5-14450HX,i5-14450HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1386,32990000,ASUS,Core 5 205H,Intel Core 5 205H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6,NVIDIA GeForce RTX 3050,6.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1388,38990000,ASUS,i5-14450HX,i5-14450HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1389,43990000,ASUS,i7-14650HX,i7-14650HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1390,49990000,ASUS,i7-14650HX,i7-14650HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1391,35790000,ASUS,Core 7 230H,Intel Core 7 230H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6,NVIDIA GeForce RTX 3050,6.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1392,54490000,ASUS,i7-14650HX,i7-14650HX,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6,NVIDIA GeForce RTX 3050,6.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1393,24990000,Acer,Intel Core Ultra 5 125H,Intel Core Ultra 5 125H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1394,21990000,Acer,Core 3 304,Intel Core 3 304,12.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1395,23990000,ASUS,Core 7 350,Intel Core 7 350,8.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1396,23490000,ASUS,Qualcomm X1-26-101,Qualcomm X1-26-101,16.0,512.0,0.0,Qualcomm Adreno GPU,Qualcomm Adreno,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1397,15490000,ASUS,Core 3100U,Core 3100U,8.0,256.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1398,25390000,ASUS,Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1399,18490000,ASUS,Core 3-100U,Intel Core 3 100U,16.0,256.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1400,36490000,ASUS,Ultra 7 255H,Ultra 7 255H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1401,39490000,ASUS,Ultra 9 285H,Ultra 9 285H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1404,24990000,Dell,i5 1335U,i5 1335U,16.0,512.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1405,89990000,Apple,M5,Apple M5,32.0,4096.0,0.0,10 nhân GPU,10 nhân GPU,0.0,13.6,,,new,,new,Dung lượng SSD cực cao (>= 4 TB); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1406,63990000,Apple,M5,Apple M5,32.0,2048.0,0.0,10 nhân GPU,10 nhân GPU,0.0,13.6,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1407,67990000,Apple,M5,Apple M5,32.0,2048.0,0.0,10 nhân GPU,10 nhân GPU,0.0,15.3,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1408,83990000,Apple,M5 Pro,Apple M5 Pro,24.0,1024.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.2,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1409,70990000,Apple,M5,Apple M5,32.0,2048.0,0.0,10 nhân GPU,10 nhân GPU,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1410,85990000,Apple,M5 Pro,Apple M5 Pro,24.0,2048.0,0.0,20 nhân GPU,20 nhân GPU,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1411,135990000,Apple,M5 Pro,Apple M5 Pro,64.0,4096.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train"
+1413,69990000,Apple,M5 Pro,Apple M5 Pro,24.0,1024.0,0.0,20 nhân GPU,20 nhân GPU,0.0,14.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1414,15290000,ASUS,Core 3 100U,Intel Core 3 100U,8.0,256.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1415,25190000,ASUS,Ultra 5 225H,Ultra 5 225H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1416,25190000,ASUS,Ultra 5 225H,Ultra 5 225H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1417,15990000,ASUS,Core 3 100U,Intel Core 3 100U,8.0,256.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1418,27490000,ASUS,Core 7 240H,Intel Core 7 240H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1419,27590000,ASUS,Core 7 240H,Intel Core 7 240H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1420,24190000,ASUS,Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1421,36990000,Acer,i5 13420H,i5 13420H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR6,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1422,30990000,Acer,Ryzen 7 7735HS,AMD Ryzen 7 7735HS,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB,NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1423,40990000,Acer,AMD Ryzen AI 5 340,AMD Ryzen AI 5 340,16.0,512.0,0.0,RTX5050 8GB,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1424,44990000,Acer,Intel Core 5 210H,Intel Core 5 210H,32.0,512.0,0.0,RTX5050 8GB,NVIDIA GeForce RTX 5050,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1425,54990000,Acer,Ryzen 7 350,AMD Ryzen 7 350,32.0,1024.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1426,38990000,Acer,Core 5-210H,Intel Core 5 210H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1427,41990000,Acer,Core 7-240H,Intel Core 7 240H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1428,54990000,Acer,i7 14650HX,i7 14650HX,32.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1429,49990000,Acer,i5 14450HX,i5 14450HX,32.0,512.0,0.0,RTX5050 8GB,NVIDIA GeForce RTX 5050,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1430,72990000,Acer,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,16.0,512.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1431,75990000,Acer,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,16.0,512.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1432,93990000,Acer,Ultra 9 288V,Ultra 9 288V,32.0,2048.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7 (992 TOPS),NVIDIA GeForce RTX 5070 Ti,12.0,14.5,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1433,91990000,Acer,i9-14900HX,i9-14900HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1434,26990000,Lenovo,Core 5 205H,Intel Core 5 205H,8.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6,NVIDIA GeForce RTX 3050,6.0,15.3,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1435,39990000,Lenovo,AMD Ryzen 7 7735HS,AMD Ryzen 7 7735HS,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1436,42990000,Lenovo,i7 13650HX,i7 13650HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1437,36990000,HP,i7 13620H,i7 13620H,24.0,512.0,0.0,GeForce RTX5050 8GB,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1438,26890000,Lenovo,i5 13420H,i5 13420H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,16.0,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1439,130990000,Apple,M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 nhân GPU,32 nhân GPU,0.0,16.3,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1440,123990000,Apple,M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 nhân GPU,32 nhân GPU,0.0,14.2,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1442,109490000,Apple,M5 Pro,Apple M5 Pro,48.0,1024.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.3,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1447,29499000,Acer,Core 5-210H,Intel Core 5 210H,16.0,512.0,0.0,RTX 4050 6GB,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1448,32490000,Lenovo,Intel Core 7 230H,Intel Core 7 230H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6,NVIDIA GeForce RTX 3050,6.0,15.3,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1449,39999000,Acer,Core 7 240H,Intel Core 7 240H,16.0,512.0,0.0,RTX5050 8GB,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1450,29499000,Acer,Core 5 205H,Intel Core 5 205H,16.0,512.0,0.0,RTX3050 4GB,NVIDIA GeForce RTX 3050,4.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1451,42499000,Gigabyte,Ryzen AI 7 350,AMD Ryzen AI 7 350,16.0,1024.0,0.0,"NVIDIA GeForce RTX 5060 (8GB of GDDR7 SDRAM, Bus Width: 128- bit)AMD Radeon Graphics",NVIDIA GeForce RTX 5060 + AMD Radeon Graphics,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1452,23399000,ASUS,Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1453,24299000,ASUS,Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1454,22899000,Acer,AMD Ryzen 7 7730U,AMD Ryzen 7 7730U,16.0,512.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1455,27499000,Acer,Intel Core Ultra 5 225H,Intel Core Ultra 5 225H,16.0,1024.0,0.0,Intel Arc 130T,Intel Arc 130T,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1456,32999000,Acer,Core 7 230H,Intel Core 7 230H,16.0,512.0,0.0,RTX3050 4GB,NVIDIA GeForce RTX 3050,4.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1457,61999000,Acer,Ryzen AI 7 350,AMD Ryzen AI 7 350,32.0,512.0,0.0,RTX5070 8GB,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1458,27490000,HP,i5-13420H,i5-13420H,16.0,512.0,0.0,Nvidia GeForce RTX 3050 6Gb GDDR6,NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1459,26990000,HP,Core 7-150U,Intel Core 7 150U,16.0,512.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1461,30990000,Lenovo,Intel Core Ultra 5 135H,Intel Core Ultra 5 135H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1462,32990000,Lenovo,Core 5 210H,Intel Core 5 210H,16.0,1024.0,0.0,Integrated Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1463,24890000,Lenovo,Core 5 205H,Intel Core 5 205H,8.0,512.0,0.0,RTX 3050 6GB,NVIDIA GeForce RTX 3050,6.0,15.3,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1464,37999000,MSI,i7 13620H,i7 13620H,16.0,512.0,0.0,RTX5050 8GB,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1465,52499000,Apple,Apple M5,Apple M5,16.0,1024.0,0.0,GPU 10 lõi,GPU 10 lõi,0.0,14.2,3024.0,1964.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1466,25390000,ASUS,AMD Ryzen 7 155,AMD Ryzen 7 155,8.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB GDDR6,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1467,26990000,ASUS,AMD Ryzen 7 155,AMD Ryzen 7 155,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB GDDR6,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1468,44990000,MSI,Intel Core i7-13620H,Intel Core i7-13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1469,33990000,Acer,Intel Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1470,73990000,Acer,Intel Core Ultra 7 355,Intel Core Ultra 7 355,32.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1471,57990000,MSI,AMD Ryzen 9 8940HX,AMD Ryzen 9 8940HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1472,62990000,MSI,AMD Ryzen 9 8940HX,AMD Ryzen 9 8940HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1473,30990000,MSI,Intel Core i7-13620H,Intel Core i7-13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1474,76990000,ASUS,Intel Core Ultra 7 255H,Intel Core Ultra 7 255H,32.0,512.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1475,40990000,MSI,Intel Core i7-13620H,Intel Core i7-13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1476,44590000,ASUS,AMD Ryzen 7 260,AMD Ryzen 7 260,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1477,29990000,Acer,AMD Ryzen 5 7640HS,AMD Ryzen 5 7640HS,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6,NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1478,29490000,ASUS,AMD Ryzen 7 8845HS,AMD Ryzen 7 8845HS,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB GDDR6,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1479,154990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train"
+1480,92990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1481,32990000,Acer,AMD Ryzen 5 7640HS,AMD Ryzen 5 7640HS,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1482,74990000,MSI,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1483,80590000,MSI,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1484,59990000,Acer,AMD Ryzen AI 7 350,AMD Ryzen AI 7 350,32.0,512.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1485,43990000,Acer,Intel Core 7 240H,Intel Core 7 240H,16.0,512.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1486,34490000,Acer,AMD Ryzen 7-7445HS,AMD Ryzen 7 7445HS,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1487,38390000,Acer,Intel Core 7 240H,Intel Core 7 240H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1488,45990000,Acer,AMD Ryzen AI 7 350,AMD Ryzen AI 7 350,16.0,512.0,0.0,RTX 5060 8GB,NVIDIA GeForce RTX 5060,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1489,31990000,Acer,Intel Core i7-13620H,Intel Core i7-13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1490,46990000,Acer,AMD Ryzen AI 5 340,AMD Ryzen AI 5 340,16.0,512.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1491,40990000,Acer,AMD Ryzen AI 5 340,AMD Ryzen AI 5 340,16.0,512.0,0.0,RTX 5050,NVIDIA GeForce RTX 5050,,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1492,54990000,Acer,AMD Ryzen AI 7 350,AMD Ryzen AI 7 350,32.0,1024.0,0.0,RTX 5060 8GB,NVIDIA GeForce RTX 5060,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1493,37990000,Gigabyte,Intel Core i7-13620H,Intel Core i7-13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1494,48990000,MSI,Intel Core i7-14650HX,Intel Core i7-14650HX,32.0,512.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7,NVIDIA GeForce RTX 5060,8.0,15.6,2560.0,1440.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1495,33990000,Gigabyte,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1496,35990000,Gigabyte,Intel Core i7-13620H,Intel Core i7-13620H,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1497,67690000,MSI,Intel Core Ultra 7 255HX,Intel Core Ultra 7 255HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1498,19490000,Acer,AMD Ryzen 7 - 7730U,AMD Ryzen 7 7730U,8.0,512.0,0.0,AMD Radeon 680M Graphics,AMD Radeon 680M Graphics,0.0,14.5,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1499,15590000,ASUS,Intel Core 3 Raptor Lake - 100U,Intel Core 3 Raptor Lake - 100U,8.0,256.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1500,25490000,ASUS,Intel Core 5 Raptor Lake - 210H,Intel Core 5 Raptor Lake - 210H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1501,21890000,ASUS,Intel Core 5 Raptor Lake - 210H,Intel Core 5 Raptor Lake - 210H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1517,111190000,Apple,Apple M5 Max - Không,Apple M5 Max,36.0,2048.0,0.0,32 nhân GPU,32 nhân GPU,0.0,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1519,188990000,ASUS,NVIDIA RTX Spark - N1X,NVIDIA RTX Spark - N1X,128.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+1563,149290000,Acer,Intel Core Ultra 9 Arrow Lake - 275HX,Intel Core Ultra 9 Arrow Lake - 275HX,192.0,2048.0,0.0,"NVIDIA GeForce RTX 5090, 24 GB",NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp); Dung lượng VRAM cực cao (>= 24 GB)"
+1585,123990000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 nhân GPU,32 nhân GPU,0.0,14.2,3024.0,1986.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1586,117690000,Apple,Apple M5 Max - Không,Apple M5 Max,36.0,2048.0,0.0,32 nhân GPU,32 nhân GPU,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1587,130990000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 nhân GPU,32 nhân GPU,0.0,16.3,3472.0,2266.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1593,109490000,Apple,Apple M5 Pro,Apple M5 Pro,48.0,1024.0,0.0,20 nhân GPU,20 nhân GPU,0.0,16.3,3472.0,2266.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1632,116990000,ASUS,Intel Core Ultra 9 Panther Lake - 386H,Intel Core Ultra 9 Panther Lake - 386H,32.0,1024.0,0.0,"NVIDIA GeForce RTX 5080, 16 GB",NVIDIA GeForce RTX 5080,16.0,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+1798,29890000,Lenovo,AMD Ryzen 7 170,AMD Ryzen 7 170,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 6GB GDDR6,NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1925,25390000,Lenovo,AMD Ryzen 5 7535HS,AMD Ryzen 5 7535HS,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6,NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1927,22990000,Acer,Intel Core i5 - 12450H,Intel Core i5-12450H,16.0,512.0,0.0,"NVIDIA GeForce RTX 3050, 4 GB",NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1941,52490000,ASUS,AMD Ryzen 9 8940HX,AMD Ryzen 9 8940HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5060 8GB GDDR7 AMD Radeon Graphics,NVIDIA GeForce RTX 5060 + AMD Radeon Graphics,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1944,21990000,Lenovo,Intel Core 5-320,Intel Core 5 320,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,13.3,,,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1945,45790000,ASUS,AMD Ryzen AI 9 - 465,AMD Ryzen AI 9 465,32.0,1024.0,0.0,AMD Radeon 880M,AMD Radeon 880M,0.0,16.0,2880.0,1800.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1948,29190000,Acer,Intel Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1949,20490000,HP,Intel Core Ultra 5-125U,Intel Core Ultra 5 125U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1953,26990000,Acer,Intel Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6 142 AI TOPs ) Intel Graphics,NVIDIA GeForce RTX 3050 + Intel Graphics,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1954,21490000,ASUS,AMD Ryzen 7-7445HS,AMD Ryzen 7 7445HS,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB GDDR6 AI TOPs: 143 TOPs,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1955,48490000,MSI,Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,"NVIDIA GeForce RTX 5070 Laptop GPU powers advanced AI with 798 AI TOPS Boost Clock 115W Maximum Graphics Power with Dynamic Boost. *May vary by scenario, Max. 170W CPU-GPU Power with MSI OverBoost Technology.",NVIDIA GeForce RTX 5070,,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1957,24490000,Acer,AMD Ryzen 5 7535HS,AMD Ryzen 5 7535HS,16.0,512.0,0.0,"NVIDIA GeForce RTX 4050 with 6 GB of dedicated GDDR6 VRAM, supporting 2560 NVIDIA CUDA Cores",NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1968,16990000,ASUS,Ryzen 5-7535HS,AMD Ryzen 5 7535HS,8.0,512.0,0.0,NVIDIA RTX 3050 4GB GDDR6,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1970,16990000,Lenovo,AMD Ryzen 7-7735H,AMD Ryzen 7 7735H,16.0,512.0,0.0,AMD Radeon 680M,AMD Radeon 680M,0.0,14.0,2880.0,1800.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1971,28490000,ASUS,AMD Ryzen 7 7735HS,AMD Ryzen 7 7735HS,16.0,1024.0,0.0,NVIDIA GeForce RTX 4060 8GB GDDR6,NVIDIA GeForce RTX 4060,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1979,19490000,ASUS,AMD Ryzen 7 - 6800H,AMD Ryzen 7 6800H,8.0,512.0,0.0,NVIDIA GeForce RTX 3050 4GB GDDR6 (95W),NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1986,23990000,LG,Intel Core i5-1340P,Intel Core i5-1340P,16.0,512.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,0.0,14.0,2880.0,1800.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1988,15990000,MSI,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,NVIDIA GeForce RTX 2050 4GB UUp to 1170MHz Boost Clock 45W Maximum Graphics Power with Dynamic Boost. AI TOPs: 104 TOPs,NVIDIA GeForce RTX 2050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+1998,12990000,Dell,Intel Core i5-1334U,Intel Core i5-1334U,8.0,512.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2001,33490000,Lenovo,Intel Ultra 9 185H,Intel Ultra 9 185H,32.0,1024.0,0.0,NVIDIA GeForce RTX 4060 8GB GDDR6,NVIDIA GeForce RTX 4060,8.0,16.0,3200.0,2000.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2002,18990000,Lenovo,Core i5 - 12500H,Intel Core i5-12500H,8.0,512.0,0.0,RTX 3050 4GB,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2004,13990000,Dell,Intel Core i7 10750H,Intel Core i7-10750H,16.0,512.0,0.0,NVIDIA GeForce RTX 2060 6GB GDDR6,NVIDIA GeForce RTX 2060,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2005,36490000,MSI,Intel Core i7-14650HX,Intel Core i7-14650HX,32.0,512.0,0.0,NVIDIA GeForce RTX 5060 Laptop GPU powers advanced AI with 572 AI TOPS,NVIDIA GeForce RTX 5060,,15.6,2560.0,1440.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2006,59990000,ASUS,Intel Core Ultra 9 processor 185H,Intel Core Ultra 9 processor 185H,32.0,1024.0,0.0,"NVIDIA GeForce RTX 4060 8GB GDDR6 ROG Boost: 2345MHz* at 100W (2295MHz Boost Clock+50MHz OC, 85W+15W Dynamic Boost)",NVIDIA GeForce RTX 4060,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2007,25990000,Acer,AMD Ryzen 7 7735HS,AMD Ryzen 7 7735HS,16.0,512.0,0.0,"NVIDIA GeForce RTX 4050 6GB GDDR6 VRAM, supporting 2560 NVIDIA CUDA Cores.",NVIDIA GeForce RTX 4050,6.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2016,55990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2017,90990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,,,NVIDIA GeForce RTX 5090 Laptop GPU 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,Dung lượng VRAM cực cao (>= 24 GB)
+2021,42990000,MSI,Core Ultra 9 275HX,Intel Core Ultra 9 275HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 5060 Laptop GPU powers advanced AI with 572 AI TOPS Boost Clock 115W Maximum Graphics Power with Dynamic Boost. *May vary by scenario. 170W CPU-GPU Power with MSI OverBoost Technology.,NVIDIA GeForce RTX 5060,,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2024,22590000,ASUS,AMD Ryzen 7 - 7735HS,AMD Ryzen 7 7735HS,8.0,512.0,0.0,"NVIDIA GeForce RTX 4060 8GB GDDR6 140W TGP 2420MHz* at 140W (2370MHz Boost Clock+50MHz OC, 115W+25W Dynamic Boost)",NVIDIA GeForce RTX 4060,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2026,21490000,Lenovo,Core i7 - 12650H,Intel Core i7-12650H,16.0,512.0,0.0,Card rời RTX 3050Ti 4GB,NVIDIA GeForce RTX 3050 Ti,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2027,15490000,Dell,AMD Ryzen 7 8840HS,AMD Ryzen 7 8840HS,16.0,512.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2038,28990000,Dell,Intel Core 5 320,Intel Core 5 320,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,13.4,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2058,26990000,Lenovo,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,16.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2076,16990000,ASUS,Intel Core 3 304,Intel Core 3 304,8.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2077,16990000,ASUS,Intel Core 3 304,Intel Core 3 304,8.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2081,222990000,MSI,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,128.0,2048.0,0.0,RTX 6144,NVIDIA GeForce RTX 6144,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+2099,21990000,Acer,Intel Core 3 304,Intel Core 3 304,12.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2121,39190000,ASUS,Intel Core Ultra 7 356H,Intel Core Ultra 7 356H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2156,20990000,ASUS,AMD Ryzen 5 40,AMD Ryzen 5 40,16.0,512.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2185,26990000,ASUS,Intel Core 7 350,Intel Core 7 350,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2186,24990000,ASUS,Intel Core Ultra 5 225H,Intel Core Ultra 5 225H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2205,25990000,HP,Intel Core Ultra 7 155H,Intel Core Ultra 7 155H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2220,28990000,ASUS,Intel Core Ultra 7 255H,Intel Core Ultra 7 255H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2233,23290000,HP,Intel Core 5 120U,Intel Core 5 120U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2303,123990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080,NVIDIA GeForce RTX 5080,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2326,123490000,Lenovo,,,64.0,1024.0,0.0,,,,15.3,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2332,140990000,MSI,Intel Core Ultra 9 290HX,Intel Core Ultra 9 290HX,64.0,2048.0,0.0,RTX 5080,NVIDIA GeForce RTX 5080,,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2347,125990000,ASUS,,,64.0,2048.0,0.0,RTX 5070,NVIDIA GeForce RTX 5070,,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2354,130990000,MSI,Intel CoreUltra 9 290HX,Intel CoreUltra 9 290HX,64.0,2048.0,0.0,RTX 5080,NVIDIA GeForce RTX 5080,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2385,114990000,MSI,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,RTX 5090,NVIDIA GeForce RTX 5090,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2432,150990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,1024.0,0.0,NVIDIA GeForce RTX 5080,NVIDIA GeForce RTX 5080,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2442,109990000,Acer,Intel Core Ultra 9 290HX,Intel Core Ultra 9 290HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5070,NVIDIA GeForce RTX 5070,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2447,157990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,1024.0,0.0,RTX 5080,NVIDIA GeForce RTX 5080,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2449,37990000,Lenovo,Intel Core 7 350,Intel Core 7 350,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,13.3,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2454,108990000,Lenovo,Intel Core Ultra 7 255H,Intel Core Ultra 7 255H,64.0,1024.0,0.0,,,,16.0,1920.0,1200.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2455,114990000,Lenovo,Intel Core Ultra 7 255H,Intel Core Ultra 7 255H,64.0,1024.0,0.0,,,,16.0,1920.0,1200.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2472,25990000,ASUS,Intel Core 7 240H,Intel Core 7 240H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+2509,116990000,ASUS,Intel Core Ultra 9 Processor 275HX,Intel Core Ultra 9 Processor 275HX,64.0,4096.0,0.0,RTX 5080,NVIDIA GeForce RTX 5080,,,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+2511,107490000,ASUS,Intel Core Ultra 9 Processor 275HX,Intel Core Ultra 9 Processor 275HX,64.0,4096.0,0.0,RTX 5080,NVIDIA GeForce RTX 5080,,,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+2576,134990000,Apple,Apple M5 Pro,Apple M5 Pro,48.0,,,,,,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2577,111490000,Apple,Apple M5 Pro,Apple M5 Pro,36.0,,,,,,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+2582,119990000,Apple,M1 Pro,Apple M1 Pro,64.0,2048.0,0.0,,,,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3031,20990000,MSI,Intel Core Ultra 7 155H,Intel Core Ultra 7 155H,32.0,1024.0,0.0,,,,13.3,,,used,,,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+3053,109990000,ASUS,AMD Ryzen Al Max+ 395,AMD Ryzen Al Max+ 395,64.0,1024.0,0.0,NVIDIA AMD Radeon Graphics,AMD Radeon Graphics,0.0,13.4,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3055,169990000,ASUS,Intel Core Ultra 9-386H,Intel Core Ultra 9 386H,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+3056,199990000,ASUS,Intel Core Ultra 9-386H,Intel Core Ultra 9 386H,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 32GB GDDR7,NVIDIA GeForce RTX 5090,32.0,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+3070,126690000,Lenovo,Intel Core Ultra 7-255H,Intel Core Ultra 7 255H,64.0,1024.0,0.0,NVIDIA NVIDIA RTX PRO 2000 8GB GDDR7,NVIDIA NVIDIA RTX PRO 2000 8GB GDDR7,,16.0,1920.0,1200.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3073,129990000,ASUS,NVIDIA RTX Spark N1X AMD AI,NVIDIA RTX Spark N1X AMD AI,64.0,1024.0,0.0,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3088,114990000,ASUS,NVIDIA RTX Spark N1X AMD AI,NVIDIA RTX Spark N1X AMD AI,48.0,1024.0,0.0,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3090,194990000,ASUS,NVIDIA RTX Spark N1X AMD AI,NVIDIA RTX Spark N1X AMD AI,128.0,1024.0,0.0,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+3091,222990000,MSI,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,128.0,2048.0,0.0,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train"
+3092,129990000,Lenovo,NVIDIA RTX Spark N1X Copilot+ PC,NVIDIA RTX Spark N1X Copilot+ PC,64.0,1024.0,0.0,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,15.3,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3236,114990000,Acer,Intel Core Ultra 9 processor 275HX,Intel Core Ultra 9 processor 275HX,64.0,3072.0,0.0,RTX 5070 Ti,NVIDIA GeForce RTX 5070 Ti,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3249,119990000,ASUS,Ultra 9,Ultra 9,32.0,1024.0,0.0,RTX 5080,NVIDIA GeForce RTX 5080,,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3288,115990000,Lenovo,Ultra 9-275HX,Ultra 9-275HX,32.0,1024.0,0.0,RTX 5070 Ti,NVIDIA GeForce RTX 5070 Ti,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3290,119990000,ASUS,RTX Spark N1X,RTX Spark N1X,48.0,1024.0,0.0,NVIDIA Blackwell RTX,NVIDIA Blackwell RTX,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3291,194990000,ASUS,RTX Spark N1X,RTX Spark N1X,128.0,1024.0,0.0,NVIDIA Blackwell RTX,NVIDIA Blackwell RTX,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+3293,112990000,ASUS,Ryzen AI Max+ 395,Ryzen AI Max+ 395,64.0,1024.0,0.0,Radeon 8060S,AMD Radeon 8060S,,13.4,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3298,129990000,Lenovo,RTX Spark N1X,RTX Spark N1X,64.0,1024.0,0.0,NVIDIA Blackwell RTX,NVIDIA Blackwell RTX,,15.3,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3337,19290000,Acer,AMD Ryzen 5 6600H,AMD Ryzen 5 6600H,16.0,4608.0,0.0,NVIDIA GeForce RTX 3050 6GB GDDR6 VRAM,NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+3371,29590000,Acer,AMD Ryzen 5 7535HS,AMD Ryzen 5 7535HS,16.0,4608.0,0.0,NVIDIA GeForce RTX 3050 với 6 GB VRAM GDDR6 chuyên dụng,NVIDIA GeForce RTX 3050,6.0,15.6,1920.0,1080.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+3408,60990000,Acer,Intel Core Ultra 7 255HX,Intel Core Ultra 7 255HX,32.0,5120.0,0.0,NVIDIA GeForce RTX 5060 với 8 GB VRAM GDDR7 chuyên dụng,NVIDIA GeForce RTX 5060,8.0,16.0,2560.0,1600.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+3475,116490000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3595,109990000,Acer,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5070 Ti với 12 GB GDDR7 VRAM chuyên dụng,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3726,38110000,Acer,AMD Ryzen AI 5 340,AMD Ryzen AI 5 340,16.0,4608.0,0.0,NVIDIA GeForce RTX 5050 8GB,NVIDIA GeForce RTX 5050,8.0,16.0,1920.0,1200.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+3734,92990000,ASUS,AMD Ryzen AI MAX+ 395,AMD Ryzen AI MAX+ 395,128.0,1024.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,13.4,2560.0,1600.0,new,,new,"Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+3754,193190000,Apple,Apple M5 Max,Apple M5 Max,128.0,2048.0,0.0,40 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 614GB/s,40 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 614GB/s,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+3805,110990000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,0.0,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3829,143990000,Apple,Apple M5 Max,Apple M5 Max,64.0,2048.0,0.0,40 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 614GB/s,40 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 614GB/s,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3850,168990000,Acer,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,192.0,8192.0,0.0,NVIDIA GeForce RTX 5090 với 24 GB VRAM GDDR7 chuyên dụng,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp); Dung lượng SSD cực cao (>= 4 TB); Dung lượng VRAM cực cao (>= 24 GB)"
+3956,109990000,Apple,Apple M5 Pro,Apple M5 Pro,48.0,2048.0,0.0,20 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 307GB/s,20 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 307GB/s,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+3986,114990000,Apple,Apple M4 Max,Apple M4 Max,64.0,2048.0,0.0,40 lõi Neural Engine 16 lõi,40 lõi Neural Engine 16 lõi,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4000,117990000,ASUS,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4046,138990000,Apple,Apple M4 Max,Apple M4 Max,128.0,2048.0,0.0,40 lõi Neural Engine 16 lõi,40 lõi Neural Engine 16 lõi,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+4061,117990000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,0.0,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4267,4690000,Acer,Intel Pentium N5030,Intel Pentium N5030,4.0,256.0,0.0,Intel UHD 605,Intel UHD 605,0.0,11.6,1366.0,768.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+4273,197140000,Apple,Apple M4 Max,Apple M4 Max,128.0,8192.0,0.0,40 lõi Neural Engine 16 lõi,40 lõi Neural Engine 16 lõi,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp); Dung lượng SSD cực cao (>= 4 TB)"
+4293,50290000,Acer,AMD Ryzen AI 7 350,AMD Ryzen AI 7 350,32.0,5120.0,0.0,NVIDIA GeForce RTX 5060 với 8 GB VRAM GDDR7 chuyên dụng,NVIDIA GeForce RTX 5060,8.0,16.0,2560.0,1600.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+4355,179990000,Apple,Apple M1 Max,Apple M1 Max,64.0,8192.0,0.0,Card tích hợp - 32 nhân GPU,Card tích hợp - 32 nhân GPU,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+4381,135990000,Apple,Apple M1 Max,Apple M1 Max,64.0,4096.0,0.0,Card tích hợp - 32 nhân GPU,Card tích hợp - 32 nhân GPU,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+4382,109990000,Acer,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,64.0,6144.0,0.0,NVIDIA GeForce RTX 5070 8 GB GDDR7 VRAM,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+4458,133000000,Apple,Apple M4 Max,Apple M4 Max,36.0,8192.0,0.0,32 lõi Neural Engine 16 lõi,32 lõi Neural Engine 16 lõi,0.0,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+4479,194990000,Apple,Apple M3 Pro,Apple M3 Pro,128.0,8192.0,0.0,40 nhân Neural Engine 16 nhân,40 nhân Neural Engine 16 nhân,0.0,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp); Dung lượng SSD cực cao (>= 4 TB)"
+4494,148990000,MSI,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,64.0,2048.0,0.0,"NVIDIA GeForce RTX 5080, 16GB GDDR7",NVIDIA GeForce RTX 5080,16.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4495,145990000,ASUS,Intel Core Ultra 9 285H,Intel Core Ultra 9 285H,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7 ROG Boost: 1647MHz* at 120W,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+4498,119990000,ASUS,AMD Ryzen AI 9 HX 370,AMD Ryzen AI 9 HX 370,64.0,2048.0,0.0,NVIDIA GeForce RTX 5070 8GB GDDR7,NVIDIA GeForce RTX 5070,8.0,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4500,138990000,MSI,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,64.0,2048.0,0.0,NVIDIA GeForce RTX 5080 Laptop 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4503,123990000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,0.0,14.2,3024.0,1986.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4504,130990000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,32 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 460GB/s,0.0,16.3,3472.0,2266.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4505,145990000,Apple,Apple M5 Max,Apple M5 Max,48.0,2048.0,0.0,40 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 614GB/s,40 lõi Neural Accelerators Công nghệ dò tia tốc độ cao bằng phần cứng Neural Engine 16 lõi Băng thông bộ nhớ 614GB/s,0.0,16.3,3472.0,2266.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4507,129990000,ASUS,NVIDIA RTX Spark N1X với 6144-core GPU and 20-core,NVIDIA RTX Spark N1X với 6144-core GPU and 20-core,64.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4510,129990000,Lenovo,NVIDIA RTX Spark N1X với 6144-core GPU và 20-core,NVIDIA RTX Spark N1X với 6144-core GPU và 20-core,64.0,1024.0,0.0,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,15.3,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4591,119990000,MSI,Intel Core Ultra 9 Arrow Lake H,Intel Core Ultra 9 Arrow Lake H,64.0,8192.0,0.0,"NVIDIA GeForce RTX 5080 Laptop GPU, GDDR7 16GB",NVIDIA GeForce RTX 5080,16.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+4593,117990000,ASUS,Intel Core Ultra 9 285H,Intel Core Ultra 9 285H,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+4612,109990000,MSI,Intel Core i9-10980HK,Intel Core i9-10980HK,64.0,2048.0,0.0,NVIDIA GeForce RTX 3080 16GB GDDR6,NVIDIA GeForce RTX 3080,16.0,17.3,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4627,181990000,Acer,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,64.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16 GB GDDR7 VRAM,NVIDIA GeForce RTX 5080,16.0,18.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4628,141990000,ASUS,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+4633,76990000,Acer,Intel Core Ultra 7 355,Intel Core Ultra 7 355,32.0,4608.0,0.0,NVIDIA GeForce RTX 5070 8 GB GDDR7 VRAM,NVIDIA GeForce RTX 5070,8.0,16.0,1920.0,1200.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+4635,91990000,Acer,Intel Core i9-14900HX,Intel Core i9-14900HX,32.0,5120.0,0.0,NVIDIA GeForce RTX 5070 8 GB GDDR7 VRAM,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+4656,104990000,Acer,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,32.0,4608.0,0.0,NVIDIA GeForce RTX 5080 16 GB GDDR7 VRAM,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+4699,114990000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,,,,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4708,110990000,Apple,Apple M5 Max,Apple M5 Max,36.0,2048.0,0.0,,,,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4713,144990000,Apple,Apple M5 Max,Apple M5 Max,64.0,2048.0,0.0,,,,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4745,114990000,ASUS,,,48.0,1024.0,0.0,NVIDIA Blackwell RTX GPU 6144-core,NVIDIA Blackwell RTX GPU 6144-core,,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4850,55990000,Microsoft,Core Ultra 5 135U,Intel Core Ultra 5 135U,32.0,256.0,0.0,,,,13.0,2880.0,1920.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+4860,111990000,Apple,Apple M5 Max,Apple M5 Max,36.0,,,Apple,Apple,,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4861,222990000,MSI,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,128.0,,,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+4862,269990000,Apple,Apple M5 Max 18,Apple M5 Max,128.0,,,Apple,Apple,,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+4863,135990000,Apple,Apple M5 Pro 18,Apple M5 Pro,64.0,,,Apple,Apple,,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4865,170490000,Acer,Ultra 9-290HX Plus,Ultra 9-290HX Plus,64.0,,,RTX 5080,NVIDIA GeForce RTX 5080,,18.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4866,179990000,ASUS,Ultra 9-290HX Plus,Ultra 9-290HX Plus,64.0,,,RTX 5090,NVIDIA GeForce RTX 5090,,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4867,169990000,ASUS,Ultra 9,Ultra 9,64.0,,,RTX 5090,NVIDIA GeForce RTX 5090,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4868,199990000,ASUS,Ultra 9-386H,Ultra 9-386H,64.0,,,RTX 5090,NVIDIA GeForce RTX 5090,,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4881,131590000,MSI,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,64.0,,,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4884,209610000,MSI,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,128.0,,,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+4905,4490000,ASUS,Intel Celeron N4020,Intel Celeron N4020,4.0,,,UHD Graphics 600,UHD Graphics 600,0.0,11.6,1366.0,768.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+4954,122990000,Apple,Apple M5 Max 18,Apple M5 Max,36.0,,,,,,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4958,144990000,Apple,Apple M5 Max 18,Apple M5 Max,48.0,,,,,,16.3,3472.0,2266.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4960,110790000,Apple,Apple M5 Pro 15,Apple M5 Pro,48.0,,,,,,14.2,3024.0,1986.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4961,184490000,Apple,Apple M5 Max 18,Apple M5 Max,64.0,,,,,,16.3,3472.0,2266.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4963,140490000,Apple,Apple M5 Max 18,Apple M5 Max,48.0,,,,,,14.2,3024.0,1986.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4964,123290000,Apple,Apple M5 Pro 18,Apple M5 Pro,48.0,,,,,,16.3,3472.0,2266.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4974,139990000,ASUS,Ultra 9-290HX,Ultra 9-290HX,32.0,,,,,,18.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4987,158990000,Apple,Apple M5 Ultra,Apple M5 Ultra,96.0,1024.0,0.0,64 lõi,64 lõi,0.0,,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+4998,106990000,Apple,Apple M2 Ultra,Apple M2 Ultra,64.0,1024.0,0.0,60-core GPU,60-core GPU,,,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5009,24590000,Dell,Intel Core i7-8550U,Intel Core i7-8550U,,,,"Intel UHD Graphics 620, AMD Radeon 530 2 GB GDDR5","Intel UHD Graphics 620, AMD Radeon 530 2 GB GDDR5",2.0,13.3,1920.0,1080.0,new,,new,Mâu thuẫn phần cứng: GPU tích hợp thuần túy nhưng gpu_vram_gb > 0
+5045,222990000,MSI,,,128.0,,,,,,16.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+5064,12990000,Acer,Intel Core i5 11600,Intel Core i5-11600,,,,onboard,onboard,0.0,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5065,139990000,MSI,,,64.0,,,,,,16.0,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi"
+5066,68990000,Apple,,,36.0,,,32 lõi Neural Engine 16 lõi Công nghệ dò tia tốc độ cao bằng phần cứng Băng thông bộ nhớ 410GB/s,32 lõi Neural Engine 16 lõi Công nghệ dò tia tốc độ cao bằng phần cứng Băng thông bộ nhớ 410GB/s,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5067,104990000,Apple,,,48.0,,,40 lõi và Neural Engine 16 lõi (Băng thông bộ nhớ 546GB/s),40 lõi và Neural Engine 16 lõi (Băng thông bộ nhớ 546GB/s),,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5068,41990000,Apple,,,,,,,,,,5120.0,2880.0,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5069,78990000,Apple,,,,,,,,,,5120.0,2880.0,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5070,95990000,Apple,,,48.0,,,40 lõi và Neural Engine 16 lõi (Băng thông bộ nhớ 546GB/s),40 lõi và Neural Engine 16 lõi (Băng thông bộ nhớ 546GB/s),,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5071,84990000,Apple,,,,,,,,,,5120.0,2880.0,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5072,58990000,Apple,,,,,,,,,,5120.0,2880.0,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5073,148990000,Apple,,,96.0,,,60 lõi Neural Engine 32 lõi Công nghệ dò tia tốc độ cao bằng phần cứng Băng thông bộ nhớ 819GB/s,60 lõi Neural Engine 32 lõi Công nghệ dò tia tốc độ cao bằng phần cứng Băng thông bộ nhớ 819GB/s,,,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi"
+5074,162790000,Apple,,,96.0,,,60 lõi Neural Engine 32 lõi Công nghệ dò tia tốc độ cao bằng phần cứng Băng thông bộ nhớ 819GB/s,60 lõi Neural Engine 32 lõi Công nghệ dò tia tốc độ cao bằng phần cứng Băng thông bộ nhớ 819GB/s,,,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi"
+5075,118490000,Apple,,,64.0,,,40 lõi và Neural Engine 16 lõi (Băng thông bộ nhớ 546GB/s),40 lõi và Neural Engine 16 lõi (Băng thông bộ nhớ 546GB/s),,,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi"
+5076,92990000,Apple,,,,,,,,,,5120.0,2880.0,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5077,51990000,Apple,,,,,,,,,,5120.0,2880.0,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5078,48990000,Apple,,,,,,,,,,5120.0,2880.0,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5079,3490000,Microsoft,,,,,,,,,11.0,,,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc); Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5080,5150000,Microsoft,,,,,,,,,11.0,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5081,14990000,MSI,,,,,,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5082,46590000,Apple,,,,,,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+5101,1389000,Acer,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc); Mâu thuẫn cấu hình-giá: RAM >= 32 GB nhưng giá < 8.000.000 VNĐ
+5102,109990000,Acer,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,8.0,2048.0,0.0,NVIDIA GeForce RTX 5070 8GB,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5103,35990000,Acer,Intel Core Ultra 7 258V,Intel Core Ultra 7 258V,32.0,1024.0,0.0,Intel Arc Graphics 140V,Intel Arc Graphics 140V,0.0,14.0,2880.0,1800.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5122,23390000,ASUS,Intel Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5125,15990000,ASUS,Intel Core 3 100U,Intel Core 3 100U,8.0,256.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5128,1989000,Acer,Intel Core Ultra 7 155H,Intel Core Ultra 7 155H,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,2880.0,1800.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+5132,17990000,ASUS,Intel Core 5 210H,Intel Core 5 210H,8.0,256.0,0.0,Intel Graphics,Intel Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5142,121990000,ASUS,Intel Core Ultra 9 285H,Intel Core Ultra 9 285H,12.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+5144,63990000,ASUS,Intel Core Ultra 9 185H,Intel Core Ultra 9 185H,32.0,1024.0,0.0,NVIDIA GeForce RTX 4060 8GB GDDR6,NVIDIA GeForce RTX 4060,8.0,16.0,2560.0,1600.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5155,119990000,ASUS,AMD Ryzen AI 9 HX 370,AMD Ryzen AI 9 HX 370,64.0,2048.0,0.0,NVIDIA GeForce RTX 5070 Laptop GPU,NVIDIA GeForce RTX 5070,,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5158,106999000,ASUS,AMD Ryzen AI MAX+ 395,AMD Ryzen AI MAX+ 395,12.0,1024.0,0.0,AMD Radeon 8060S Graphics,AMD Radeon 8060S,,13.4,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5159,107990000,ASUS,AMD Ryzen AI MAX+ 395,AMD Ryzen AI MAX+ 395,12.0,128.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,13.4,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5163,120990000,ASUS,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,18.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+5164,169990000,ASUS,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090 Laptop GPU,NVIDIA GeForce RTX 5090,,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5178,106990000,ASUS,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,4096.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7 Intel AI Boost NPU up to 13TOPS,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+5179,134990000,ASUS,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,4096.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7 Intel AI Boost NPU up to 13TOPS,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB); Dung lượng VRAM cực cao (>= 24 GB)"
+5180,121390000,ASUS,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,12.0,2048.0,0.0,NVIDIA GeForce RTX 5090 Laptop GPU 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+5182,109990000,ASUS,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,4096.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7 Intel AI Boost NPU up to 13TOPS,NVIDIA GeForce RTX 5080,16.0,18.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+5184,1990000,ASUS,AMD Ryzen 7 7435HS,AMD Ryzen 7 7435HS,16.0,512.0,0.0,NVIDIA GeForce RTX 3050 Laptop GPU 4GB GDDR6,NVIDIA GeForce RTX 3050,4.0,15.6,1920.0,1080.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+5198,159990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,12.0,2048.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+5257,1490000,ASUS,Intel Core 5 320,Intel Core 5 320,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+5264,1490000,ASUS,Intel Core 5 320;,Intel Core 5 320,16.0,512.0,0.0,Intel Graphics tích hợp,Intel Graphics,0.0,16.0,1920.0,1200.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+5280,87990000,ASUS,Intel Core Ultra X9 388H,Intel Core Ultra X9 388H,32.0,1024.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,2880.0,1800.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5326,125990000,HP,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,12.0,2048.0,0.0,NVIDIA GeForce RTX 5080 Laptop GPU,NVIDIA GeForce RTX 5080,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5356,28890000,HP,Intel Core Ultra 5 225U,Intel Core Ultra 5 225U,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,13.3,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5402,26590000,HP,Intel Core 5 210H,Intel Core 5 210H,16.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5432,49890000,HP,Intel Core Ultra 7 355,Intel Core Ultra 7 355,32.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+5442,114990000,HP,Intel Core Ultra 7 356H,Intel Core Ultra 7 356H,12.0,1024.0,0.0,RTX PRO 2000,RTX PRO 2000,,16.0,1920.0,1200.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5481,129990000,Lenovo,Intel Core i9-14900HX,Intel Core i9-14900HX,32.0,2048.0,0.0,NVIDIA GeForce RTX 4090 16GB GDDR6,NVIDIA GeForce RTX 4090,16.0,16.0,3200.0,2000.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5488,109999000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5489,154990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5490,116990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5491,114990000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train"
+5574,92990000,Lenovo,Intel Core Ultra 7 255H,Intel Core Ultra 7 255H,32.0,4096.0,0.0,NVIDIA RTX PRO 1000 Blackwell Generation 8GB GDDR7 Laptop GPU,NVIDIA RTX PRO 1000 Blackwell Generation 8GB GDDR7 Laptop GPU,,16.0,1920.0,1200.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+5669,145990000,MSI,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,64.0,2048.0,0.0,NVIDIA GeForce RTX 5080 Laptop 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5671,129990000,MSI,Intel Core Ultra 9 285HX,Intel Core Ultra 9 285HX,12.0,4096.0,0.0,NVIDIA GeForce RTX 5080 Laptop GPU,NVIDIA GeForce RTX 5080,,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+5672,149990000,MSI,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,12.0,2048.0,0.0,NVIDIA GeForce RTX 5080 Laptop GPU,NVIDIA GeForce RTX 5080,,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5678,149990000,MSI,Intel Core Ultra 9 285HX,Intel Core Ultra 9 285HX,12.0,6144.0,0.0,NVIDIA GeForce RTX 5080 Laptop GPU,NVIDIA GeForce RTX 5080,,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+5679,179990000,MSI,Intel Core Ultra 9 285HX,Intel Core Ultra 9 285HX,12.0,6144.0,0.0,NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB); Dung lượng VRAM cực cao (>= 24 GB)"
+5680,114990000,MSI,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5090 Laptop GPU,NVIDIA GeForce RTX 5090,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5688,104990000,Acer,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,32.0,4096.0,0.0,NVIDIA GeForce RTX 5080 16GB,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+5689,26990000,Acer,Intel Core Ultra 9 290HX Plus,Intel Core Ultra 9 290HX Plus,64.0,4096.0,0.0,NVIDIA GeForce RTX 5090 24GB,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,Dung lượng SSD cực cao (>= 4 TB); Dung lượng VRAM cực cao (>= 24 GB)
+5747,56000000,Dell,Intel Core i9-13950HX vPro,Intel Core i9-13950HX,64.0,1024.0,0.0,NVIDIA RTX 4000 Ada 12GB GDDR6,NVIDIA RTX 4000 Ada Generation,12.0,17.3,1920.0,1080.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+5776,176290000,ASUS,Intel Core Ultra 9 290HX,Intel Core Ultra 9 290HX,32.0,2048.0,0.0,RTX5090 24GB,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+5778,123299000,ASUS,Intel Core Ultra 9,Intel Core Ultra 9,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 Ti 16GB GDDR7,NVIDIA GeForce RTX 5080 Ti,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+5934,119300000,HP,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5080 Laptop GPU,NVIDIA GeForce RTX 5080,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6007,110290000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6014,37990000,Lenovo,Intel Core i5-13450HX,Intel Core i5-13450HX,16.0,512.0,0.0,NVIDIA GeForce RTX 5050 8GB GDDR7,NVIDIA GeForce RTX 5050,8.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+6061,29690000,Lenovo,Intel Core Ultra 5 226V,Intel Core Ultra 5 226V,16.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+6083,1000000,Lenovo,Intel Core Ultra 5 228V,Intel Core Ultra 5 228V,32.0,512.0,0.0,Intel Arc Graphics,Intel Arc Graphics,0.0,14.0,1920.0,1200.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc); Mâu thuẫn cấu hình-giá: RAM >= 32 GB nhưng giá < 8.000.000 VNĐ
+6103,149990000,MSI,: Arrow Lake,: Arrow Lake,64.0,2048.0,0.0,: Nvidia GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,18.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6104,194890000,MSI,: Arrow Lake,: Arrow Lake,96.0,2048.0,0.0,: Nvidia GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+6105,149990000,MSI,: Arrow Lake,: Arrow Lake,64.0,6144.0,0.0,: Nvidia GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,18.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+6106,176690000,MSI,: Arrow Lake,: Arrow Lake,96.0,6144.0,0.0,: Nvidia GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB); Dung lượng VRAM cực cao (>= 24 GB)"
+6107,171790000,MSI,: Arrow Lake,: Arrow Lake,64.0,6144.0,0.0,: Nvidia GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB); Dung lượng VRAM cực cao (>= 24 GB)"
+6121,48299000,MSI,Intel Core Ultra 9 288V Embedded,Intel Core Ultra 9 288V,32.0,4096.0,0.0,Intel Arc 140V GPU,Intel Arc 140V,0.0,13.3,2880.0,1800.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+6122,49299000,MSI,Intel Arc 140V GPU,Intel Arc 140V GPU,32.0,4096.0,0.0,VGA Intel Arc 140V,Intel Arc Graphics 140V,,16.0,3840.0,2400.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+6124,139990000,MSI,: Arrow Lake,: Arrow Lake,64.0,2048.0,0.0,: Nvidia GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6132,24990000,ASUS,Intel Core 7 350,Intel Core 7 350,8.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+6133,18590000,HP,Intel Core i5-1334U,Intel Core i5-1334U,8.0,512.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+6136,18890000,Lenovo,Intel Core 5 315,Intel Core 5 315,12.0,512.0,0.0,Intel Graphics,Intel Graphics,0.0,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+6145,1389000,Acer,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,NVIDIA GeForce RTX2050 4GB,NVIDIA GeForce RTX 2050,4.0,15.6,1920.0,1080.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+6229,129900000,Lenovo,: Arrow Lake,: Arrow Lake,64.0,1024.0,0.0,: Nvidia GeForce RTX 2000 Ada 8GB GDDR6,NVIDIA RTX 2000 Ada Generation,8.0,16.0,1920.0,1200.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6252,4490000,Dell,Intel Core i9-13900HX,Intel Core i9-13900HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 4060 8GB GDDR6,NVIDIA GeForce RTX 4060,8.0,15.6,1920.0,1080.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+6279,2890000,HP,Intel Core i3-1315U,Intel Core i3-1315U,8.0,256.0,0.0,Intel UHD,Intel UHD,0.0,14.0,1920.0,1080.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+6307,113990000,Lenovo,: Arrow Lake,: Arrow Lake,32.0,1024.0,0.0,: Nvidia GeForce RTX 5070Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6415,109990000,ASUS,: Meteor Lake,: Meteor Lake,32.0,1024.0,0.0,: Nvidia GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6427,182790000,ASUS,: Meteor Lake,: Meteor Lake,64.0,2048.0,0.0,: Nvidia GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+6577,138490000,HP,: Arrow Lake,: Arrow Lake,64.0,2048.0,0.0,: Nvidia GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.1,2560.0,1440.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+6604,118990000,ASUS,,,48.0,1024.0,0.0,: NVIDIA Blackwell RTX 6144 GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6624,139990000,MSI,Intel Core Ultra 7 processor 155H with Intel AI Boost,Intel Core Ultra 7 processor 155H with Intel AI Boost,32.0,1024.0,0.0,,,,13.3,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6625,139990000,MSI,NVIDIA RTX Spark,NVIDIA RTX Spark,64.0,2048.0,0.0,,,,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6626,113990000,ASUS,,,48.0,1024.0,0.0,: NVIDIA Blackwell RTX 6144 GPU,NVIDIA GeForce RTX 6144,,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6631,2399000,MSI,Intel Core i5-13420H,Intel Core i5-13420H,16.0,512.0,0.0,NVIDIA GeForce RTX 4050 Laptop GPU 6GB GDDR6 powers advanced AI with 194 AI TOPS 1605MHzx Up to Boost Clock 45W Maximum Graphics Power with Dynamic Boost.,NVIDIA GeForce RTX 4050,6.0,,1920.0,1080.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+6634,2399000,MSI,Intel Core Ultra 7 251HX,Intel Core Ultra 7 251HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Laptop 12GB GDDR7,NVIDIA GeForce RTX 5070,12.0,,2560.0,1600.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+6645,71990000,Lenovo,Intel Core Ultra 5-125U,Intel Core Ultra 5 125U,16.0,512.0,0.0,,,,20.0,1920.0,1200.0,new,,new,Kích thước màn hình > 18 inch bất thường với laptop (20 inch)
+6653,139990000,MSI,,,64.0,2048.0,0.0,Up to NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6676,139000000,HP,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,,,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6677,119000000,HP,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,,,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6688,110299000,Acer,,,64.0,2048.0,0.0,RTX 5070 8GB,NVIDIA GeForce RTX 5070,8.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6705,36990000,ASUS,AMD Ryzen AI 7 445,AMD Ryzen AI 7 445,32.0,1024.0,0.0,,,,14.0,1920.0,1200.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+6728,28990000,Acer,AMD Ryzen 5-7535HS,AMD Ryzen 5 7535HS,16.0,512.0,0.0,,,,20.0,1920.0,1080.0,new,,new,Kích thước màn hình > 18 inch bất thường với laptop (20 inch)
+6731,122990000,Lenovo,,,64.0,1024.0,0.0,: NVIDIA Blackwell RTX 6144 GPU,NVIDIA GeForce RTX 6144,,15.3,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6744,130290000,MSI,Intel Core Ultra 9 285HX,Intel Core Ultra 9 285HX,,8192.0,0.0,VGA NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng SSD cực cao (>= 4 TB)"
+6745,100290000,MSI,,,16.0,4096.0,0.0,VGA NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,18.0,3840.0,2400.0,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+6747,108299000,MSI,,,32.0,2048.0,0.0,VGA NVIDIA GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+6769,139990000,MSI,,,128.0,2048.0,0.0,: NVIDIA Blackwell RTX 6144 GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2160.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+6778,139990000,MSI,,,64.0,2048.0,0.0,: NVIDIA Blackwell RTX 6144 GPU,NVIDIA GeForce RTX 6144,,16.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6857,127990000,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,64.0,1024.0,0.0,GPU NVIDIA GeForce RTX 5080 ROG Boost: Turbo mode: 1550MHz at 135W*,NVIDIA GeForce RTX 5080,,,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6859,114990000,ASUS,,,48.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6860,122990000,ASUS,,,64.0,1024.0,0.0,NVIDIA Blackwell RTX GPU,NVIDIA Blackwell RTX GPU,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6863,189999900,ASUS,Intel Core Ultra 9 386H,Intel Core Ultra 9 386H,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090,NVIDIA GeForce RTX 5090,,,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6866,108990000,ASUS,Intel Core Ultra 9 386H Intel NPU up to 50TOPS,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6913,139990000,MSI,Intel Core Ultra 5,Intel Core Ultra 5,16.0,2048.0,0.0,NVIDIA GeForce RTX 4050 6GB,NVIDIA GeForce RTX 4050,6.0,13.0,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6916,116790000,ASUS,: Meteor Lake,: Meteor Lake,32.0,1024.0,0.0,: Nvidia GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6917,168990000,ASUS,: Meteor Lake,: Meteor Lake,64.0,2048.0,0.0,: Nvidia GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+6921,111290000,ASUS,,,48.0,1024.0,0.0,,,,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6922,118290000,ASUS,,,48.0,1024.0,0.0,,,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+6923,189300000,ASUS,,,128.0,1024.0,0.0,,,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+6978,121990000,ASUS,: Meteor Lake,: Meteor Lake,64.0,2048.0,0.0,: Nvidia GeForce RTX 5090 24GB GDDR7,NVIDIA GeForce RTX 5090,24.0,16.0,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+6984,111990000,Acer,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,,,NVIDIA GeForce RTX 5090 24GB,NVIDIA GeForce RTX 5090,24.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng VRAM cực cao (>= 24 GB)"
+7003,4490000,Dell,AMD Ryzen 7 6800H,AMD Ryzen 7 6800H,16.0,,,NVIDIA GeForce RTX 3060 6GB GDDR6,NVIDIA GeForce RTX 3060,6.0,,1920.0,1080.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+7064,101990000,Acer,Intel Core,Intel Core,32.0,4096.0,0.0,,,,,,,new,,new,Dung lượng SSD cực cao (>= 4 TB)
+7088,15100000,Lenovo,Intel Core i3 8130U,Intel Core i3-8130U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+7089,12390000,Dell,8th Gen Intel Core i7 8850H,Intel Core i7-8850H,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+7090,26900000,Dell,Intel Core i7 8705G,Intel Core i7-8705G,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+7091,6500000,HP,Intel Core i5-7300U,Intel Core i5-7300U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+7092,17790000,Dell,Intel Core i7-10750H,Intel Core i7-10750H,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+7093,19990000,Acer,AMD Ryzen 5-3500U,AMD Ryzen 5 3500U,8.0,,,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+7094,1190000,Lenovo,,,,,,,,,,,,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc); Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+7095,12700000,Lenovo,,,,,,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+7114,16990000,Dell,i5-1145G7,i5-1145G7,16.0,256.0,0.0,Iris Xe Graphics,Iris Xe Graphics,0.0,13.3,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7181,131990000,Apple,Chip Apple M5 Max CPU 18 lõi với 6 lõi siêu xử lý và 12 lõi hiệu năng,Apple M5 Max,48.0,2048.0,0.0,GPU 40 lõi,GPU 40 lõi,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7308,116490000,Apple,Chip Apple M5 Max CPU 18 lõi với 6 lõi siêu xử lý và 12 lõi hiệu năng,Apple M5 Max,36.0,2048.0,0.0,GPU 32 lõi,GPU 32 lõi,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7332,3390000,Masstel,Intel Celeron N4120 1.1 Ghz,Intel Celeron N4120 1.1 Ghz,4.0,128.0,0.0,Intel UHD,Intel UHD,0.0,14.0,1366.0,768.0,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+7380,109030000,ASUS,Intel Core Ultra 9 386H 2.1 GHz,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,14.0,2880.0,1800.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7443,209610000,MSI,NVIDIA RTX Spark N1X,NVIDIA RTX Spark N1X,128.0,2048.0,0.0,NVIDIA Blackwell RTX 6144-core GPU,NVIDIA GeForce RTX 6144,,16.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+7452,109990000,Acer,Intel Core Ultra 9 275HX 5.4 GHz 36MB Cache),Intel Core Ultra 9 275HX,64.0,2048.0,0.0,"NVIDIA GeForce RTX 5070 Ti với 12 GB GDDR7 VRAM chuyên dụng, hỗ trợ 5888 lõi NVIDIA CUDA",NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7524,112790000,ASUS,Intel Core Ultra 9 386H 2.1 GHz,Intel Core Ultra 9 386H,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080 16GB GDDR7,NVIDIA GeForce RTX 5080,16.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7580,119000000,Lenovo,"Intel Core Ultra 9 275HX, 24 lõi / 24 luồng, Max Turbo up to 5.4GHz, 36MB Intel Smart Cache",Intel Core Ultra 9 275HX,32.0,1024.0,0.0,"NVIDIA GeForce RTX 5070 Ti 12GB GDDR7, Boost Clock 2220MHz, TGP 140W, 992 AI TOPS",NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7588,92990000,ASUS,AMD Ryzen AI MAX+ 395 3.0GHz,AMD Ryzen AI MAX+ 395 3.0GHz,128.0,1024.0,0.0,AMD Radeon Graphics,AMD Radeon Graphics,0.0,13.4,2560.0,1600.0,new,,new,"Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+7602,19160000,Lenovo,Intel Core i5-10300H,Intel Core i5-10300H,8.0,512.0,0.0,NVIDIA GeForce GTX 1650 4GB GDDR6,NVIDIA GeForce GTX 1650,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7615,16990000,HP,Intel Core i5-1235U,Intel Core i5-1235U,8.0,256.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,0.0,13.3,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7616,12490000,Acer,Intel Core i5-1035G1,Intel Core i5-1035G1,4.0,256.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7634,14990000,Lenovo,Intel Core i5-1135G7,Intel Core i5-1135G7,8.0,512.0,0.0,Intel Iris Xe Graphics,Intel Iris Xe Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7660,17790000,ASUS,AMD Ryzen 7 – 3750H,AMD Ryzen 7 3750H,,512.0,0.0,Geforce GTX 1650 4GB,NVIDIA GeForce GTX 1650,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7665,110990000,Apple,Chip Apple M5 Max CPU 18 lõi với 6 lõi siêu xử lý và 12 lõi hiệu năng,Apple M5 Max,36.0,2048.0,0.0,GPU 32 lõi,GPU 32 lõi,0.0,14.2,3024.0,1964.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7669,148990000,Apple,CPU 28 lõi với 20 lõi hiệu năng và 8 lõi tiết kiệm điện,CPU 28 lõi với 20 lõi hiệu năng và 8 lõi tiết kiệm điện,96.0,1024.0,0.0,GPU 60 lõi,GPU 60 lõi,,,,,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7689,8990000,HP,Core i3 1115G4,Intel Core i3-1115G4,8.0,256.0,0.0,Intel UHD,Intel UHD,0.0,14.0,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7707,30990000,MSI,Intel Core i7 11800H,Intel Core i7-11800H,16.0,512.0,0.0,Geforce RTX 3050Ti 4GB,NVIDIA GeForce RTX 3050 Ti,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7718,168990000,Acer,"Intel Core Ultra 9 275HX, 5.4 GHz, 36MB Cache)",Intel Core Ultra 9 275HX,192.0,6144.0,0.0,"NVIDIA GeForce RTX 5090 với 24 GB VRAM GDDR7 chuyên dụng, hỗ trợ 10496 lõi NVIDIA CUDA",NVIDIA GeForce RTX 5090,24.0,18.0,3840.0,2400.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp); Dung lượng SSD cực cao (>= 4 TB); Dung lượng VRAM cực cao (>= 24 GB)"
+7756,17820000,Lenovo,AMD Ryzen 5 4600H,AMD Ryzen 5 4600H,8.0,256.0,0.0,NVIDIA GeForce GTX 1650 4GB,NVIDIA GeForce GTX 1650,4.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7767,17490000,ASUS,Intel Core i5 1035G1,Intel Core i5-1035G1,8.0,256.0,0.0,Intel UHD Graphics,Intel UHD Graphics,0.0,15.6,1920.0,1080.0,new,,new,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+7811,109990000,Apple,Chip Apple M5 Pro CPU 18 lõi với 6 lõi siêu xử lý và 12 lõi hiệu năng,Apple M5 Pro,48.0,2048.0,0.0,GPU 20 lõi,GPU 20 lõi,0.0,16.2,3456.0,2234.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+7872,49990000,ASUS,Intel Core i9-13980HX 2.2 GHz,Intel Core i9-13980HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 4080 12GB GDDR6,NVIDIA GeForce RTX 4080,12.0,16.0,2560.0,1600.0,used,"Sản phẩm thu lại từ khách hàng không còn nhu cầu, ngoại hình đẹp như máy mới (Một số sản phẩm có thể đã qua bảo hành hãng hoặc sửa chữa thay thế linh kiện, hiệu suất pin không bằng hàng mới), nguồn gốc rõ ràng, xuất hoá đơn eVAT.",like_new,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+8338,101090000,Lenovo,"Intel Core Ultra 9 275HX, 24 lõi / 24 luồng, Max Turbo up to 5.4GHz, 36MB Intel Smart Cache",Intel Core Ultra 9 275HX,32.0,1024.0,0.0,"NVIDIA GeForce RTX 5070 Ti 12GB GDDR7, Boost Clock 2220MHz, TGP 140W, 992 AI TOPS",NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+8408,52090000,Lenovo,"Intel Core Ultra 7 258V, 8 lõi / 8 luồng, Max Turbo up to 4.8GHz, 12MB Intel Smart Cache",Intel Core Ultra 7 258V,32.0,1024.0,0.0,Intel Arc Graphics 140V,Intel Arc Graphics 140V,0.0,14.0,2880.0,1800.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+8461,56590000,ASUS,AMD Ryzen AI 9 HX 370 2.0GHz,AMD Ryzen AI 9 HX 370,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti 12GB GDDR7,NVIDIA GeForce RTX 5070 Ti,12.0,14.0,2880.0,1800.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+8507,58690000,MSI,AMD Ryzen AI 9 HX 370,AMD Ryzen AI 9 HX 370,32.0,1024.0,0.0,"NVIDIA GeForce RTX 5070 Ti Laptop GPU, GDDR7 12GB",NVIDIA GeForce RTX 5070 Ti,12.0,16.0,2560.0,1600.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+8513,51890000,Lenovo,"Intel Core Ultra 7 258V, 8 lõi / 8 luồng, Max Turbo up to 4.8GHz, 12MB",Intel Core Ultra 7 258V,32.0,1024.0,0.0,Intel Arc Graphics 140V,Intel Arc Graphics 140V,0.0,14.0,2880.0,1800.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+8848,52990000,ASUS,AMD Ryzen AI MAX+ 392 3.2GHz,AMD Ryzen AI MAX+ 392 3.2GHz,64.0,1024.0,0.0,AMD Radeon 8060S Graphics,AMD Radeon 8060S,,14.0,2560.0,1600.0,used,"Sản phẩm thu lại từ khách hàng không còn nhu cầu, ngoại hình đẹp như máy mới (Một số sản phẩm có thể đã qua bảo hành hãng hoặc sửa chữa thay thế linh kiện, hiệu suất pin không bằng hàng mới), nguồn gốc rõ ràng, xuất hoá đơn eVAT.",like_new,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+8894,1000000,Dell,Intel Core i5-2450M,Intel Core i5-2450M,6.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+8895,4500000,HP,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+8956,3300000,Acer,,,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+8976,14000000,Apple,,,8.0,,,,,,13.0,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+8978,64900000,Lenovo,,,16.0,1024.0,0.0,NVIDIA GeForce RTX 5070,NVIDIA GeForce RTX 5070,,16.0,2560.0,1600.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+8992,1400000,HP,Intel Core i3,Intel Core i3,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+8994,13000000,ASUS,Intel Core Ultra,Intel Core Ultra,32.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+8997,1500000,HP,Intel Core i5-6300U,Intel Core i5-6300U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9001,1200000,Apple,Intel Core 2 Duo,Intel Core 2 Duo,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9024,3500000,Apple,Apple M3,,8.0,256.0,0.0,,,,12.0,,,used,,,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3)
+9025,2200000,Acer,Intel Core i5,Intel Core i5,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9049,65000000,Apple,Apple M4 Pro,Apple M4 Pro,48.0,512.0,0.0,,,,,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9052,2000000,Dell,,,16.0,120.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9057,1150000,HP,,,4.0,,,,,,14.0,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9089,4000000,Lenovo,Ryzen 9,Ryzen 9,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070,NVIDIA GeForce RTX 5070,,16.0,2560.0,1600.0,used,,,Mâu thuẫn cấu hình-giá: RAM >= 32 GB nhưng giá < 8.000.000 VNĐ
+9090,2700000,HP,,,16.0,32.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9111,1050000,Dell,Intel Core i3,Intel Core i3,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9113,5000000,ASUS,Intel Core i5-8265U,Intel Core i5-8265U,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9151,6200000,Lenovo,AMD Ryzen 5 5500U,AMD Ryzen 5 5500U,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9153,13200000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9187,2500000,Dell,Intel Core i5-6200U,Intel Core i5-6200U,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9195,14499000,Apple,,,8.0,256.0,0.0,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9201,1500000,HP,Intel Celeron,Intel Celeron,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9212,53000000,Apple,Apple M4 Pro,Apple M4 Pro,48.0,512.0,0.0,,,,14.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9213,58999000,Apple,Apple M5 Pro,Apple M5 Pro,24.0,1024.0,0.0,,,,14.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9218,3500000,Dell,Intel Core i5-6300U,Intel Core i5-6300U,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9221,49990000,ASUS,AMD Ryzen 9 8940HX,AMD Ryzen 9 8940HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti,NVIDIA GeForce RTX 5070 Ti,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9223,59000000,Dell,Intel Core Ultra 7 265HX,Intel Core Ultra 7 265HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 2000,NVIDIA GeForce RTX 2000,,16.0,3840.0,2400.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9263,3000000,HP,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9274,2800000,ASUS,Intel Core i3,Intel Core i3,6.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9285,14800000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9363,52000000,Apple,Apple M4 Pro,Apple M4 Pro,16.0,512.0,0.0,,,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9370,4200000,Apple,,,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9371,52000000,Apple,Apple M2 Max,Apple M2 Max,64.0,1024.0,0.0,,,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9405,2250000,Lenovo,Intel Core i5-6300U,Intel Core i5-6300U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9414,6500000,Apple,,,16.0,512.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9429,6700000,Apple,Intel Core i7,Intel Core i7,32.0,512.0,0.0,,,,15.0,,,used,,,Mâu thuẫn cấu hình-giá: RAM >= 32 GB nhưng giá < 8.000.000 VNĐ
+9433,1500000,Lenovo,Intel Core 2 Duo,Intel Core 2 Duo,2.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9447,5900000,Dell,Intel Core i7-8850H,Intel Core i7-8850H,32.0,1024.0,0.0,,,,,,,used,,,Mâu thuẫn cấu hình-giá: RAM >= 32 GB nhưng giá < 8.000.000 VNĐ
+9460,1990000,ASUS,Intel Celeron N3060,Intel Celeron N3060,2.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9511,4499000,HP,Intel Core i5-1135G7,Intel Core i5-1135G7,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9516,6600000,Apple,Intel Core i5,Intel Core i5,,128.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9530,8999999,Dell,Intel Core i5-11320H,Intel Core i5-11320H,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9531,24500000,Apple,Apple M4,Apple M4,,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9545,4500000,Dell,Intel Core i7,Intel Core i7,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9573,54900000,Apple,Apple M5 Pro,Apple M5 Pro,48.0,1024.0,0.0,,,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9606,24900000,Lenovo,,,32.0,,,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9654,5900000,ASUS,Intel Core i5-1135G7,Intel Core i5-1135G7,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9672,57990000,Apple,Apple M5 Pro,Apple M5 Pro,24.0,1024.0,0.0,,,,14.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9686,1300000,ASUS,Intel Core i7-3620QM,Intel Core i7-3620QM,,,,,,,15.6,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9702,1600000,HP,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9705,12500000,Apple,Apple M1,Apple M1,,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9708,1700000,ASUS,Intel Celeron,Intel Celeron,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9710,14000000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9742,1250000,Lenovo,,,2.0,,,,,,11.6,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9754,82500000,Apple,Apple M4 Max,Apple M4 Max,48.0,1024.0,0.0,,,,16.0,3840.0,2160.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9781,1000000,Dell,Intel Core i5-4210M,Intel Core i5-4210M,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9783,25500000,Apple,Apple M4,Apple M4,16.0,256.0,0.0,,,,,,,used,,,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+9784,69900000,Apple,Apple M3 Max,Apple M3 Max,32.0,1024.0,0.0,,,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9797,27500000,Apple,Apple M3,Apple M3,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9805,1800000,Lenovo,Intel Core i5-8250U,Intel Core i5-8250U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9817,3000000,Dell,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9837,63000000,Apple,Apple M5 Pro,Apple M5 Pro,24.0,1024.0,0.0,,,,,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9839,1600000,Huawei,M3,,4.0,128.0,0.0,,,,,,,used,,,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3); Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9843,60000000,ASUS,Intel Core i9-14900HX,Intel Core i9-14900HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 4090,NVIDIA GeForce RTX 4090,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9878,7600000,Lenovo,Intel Core i5-9300H,Intel Core i5-9300H,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9882,3200000,Fujitsu,Intel Core i5,Intel Core i5,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9903,15000000,Apple,,,,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9920,3500000,Dell,Intel Core i5-6200U,Intel Core i5-6200U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9971,52000000,MSI,Intel Core Ultra 7 255HX,Intel Core Ultra 7 255HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti,NVIDIA GeForce RTX 5070 Ti,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+9984,17600000,Apple,Apple M2,Apple M2,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9985,1200000,HP,Intel Core i7-4810MQ,Intel Core i7-4810MQ,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9986,3000000,HP,Intel Core i5-7200U,Intel Core i5-7200U,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9994,5800000,Apple,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9995,13500000,Apple,Apple M1,Apple M1,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+9999,9900000,Apple,Apple M1,Apple M1,,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10001,1900000,HP,,,8.0,120.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10029,1090000,Dell,Intel Core i3-4010U,Intel Core i3-4010U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10046,2700000,Dell,,,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10050,2600000,ASUS,M3,,8.0,128.0,0.0,,,,,,,used,,,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3); Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10075,1450000,Apple,Intel Core i5,Intel Core i5,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10080,4400000,Apple,Intel Core i5,Intel Core i5,8.0,128.0,0.0,,,,,,,used,,,Dòng trùng lặp hoàn toàn với một bản ghi trước đó trong tập train
+10091,15700000,Apple,,,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10095,149000000,Dell,Intel Core Ultra 9 285HX,Intel Core Ultra 9 285HX,128.0,1024.0,0.0,NVIDIA GeForce RTX 4000,NVIDIA GeForce RTX 4000,,16.0,3840.0,2160.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ); Dung lượng RAM cực cao (>= 128 GB, nhóm workstation/flagship hiếm gặp)"
+10105,10000000,MSI,Intel Core i7-10750H,Intel Core i7-10750H,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10107,4800000,MSI,Intel Core i7-6700,Intel Core i7-6700,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10110,3000000,HP,Intel Core i3-8145U,Intel Core i3-8145U,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10128,76000000,Lenovo,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5080,NVIDIA GeForce RTX 5080,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10145,6999000,Microsoft,M3,,8.0,128.0,0.0,,,,10.5,1920.0,1080.0,used,,,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3)
+10172,3200000,Dell,Intel Core i5,Intel Core i5,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10178,1900000,Lenovo,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10190,1600000,Dell,Intel Core i7,Intel Core i7,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10194,6400000,Lenovo,Intel Core i5-1135G7,Intel Core i5-1135G7,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10198,2700000,ASUS,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10205,62900000,Lenovo,,,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti,NVIDIA GeForce RTX 5070 Ti,,16.0,2560.0,1600.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10212,71900000,Apple,Apple M4 Max,Apple M4 Max,64.0,1024.0,0.0,,,,16.2,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10227,3600000,Apple,,,8.0,121.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10262,60900000,Lenovo,Intel Core Ultra,Intel Core Ultra,32.0,1024.0,0.0,,,,,2560.0,1600.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10268,5200000,ASUS,Intel Core i3-1125G4,Intel Core i3-1125G4,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10285,1000000,Dell,Intel Core 2 Quad,Intel Core 2 Quad,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10303,46500000,Dell,,,32.0,512.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10325,6900000,Dell,Intel Core i7-10810,Intel Core i7-10810,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10331,8900000,Lenovo,Intel Core i5-12450H,Intel Core i5-12450H,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10340,9500000,Dell,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10347,1800000,Microsoft,Intel Pentium,Intel Pentium,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10350,4500000,Dell,Intel Core i7-8665U,Intel Core i7-8665U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10352,2200000,ASUS,Intel Core i5-8250U,Intel Core i5-8250U,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10366,5000000,ASUS,Intel Core i7,Intel Core i7,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10375,4200000,Dell,,,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10392,4300000,Microsoft,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10395,73900000,Apple,Apple M4 Max,Apple M4 Max,64.0,1024.0,0.0,,,,,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10399,6300000,Apple,Apple M3,,8.0,256.0,0.0,,,,12.0,,,used,,,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3)
+10410,83500000,HP,Intel Core Ultra,Intel Core Ultra,32.0,1024.0,0.0,NVIDIA GeForce RTX 5090,NVIDIA GeForce RTX 5090,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10434,15500000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10439,9900000,ASUS,Ryzen 5,Ryzen 5,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10485,5540000,Apple,,,,512.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10494,3600000,Apple,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10515,16900000,Apple,,,8.0,256.0,0.0,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10521,2500000,HP,Intel Core i5-4300U,Intel Core i5-4300U,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10529,4500000,Apple,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10538,64000000,Dell,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070 Ti,NVIDIA GeForce RTX 5070 Ti,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10563,2700000,Dell,Intel Core i5-7200U,Intel Core i5-7200U,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10565,4900000,Apple,Apple M3,,8.0,256.0,0.0,,,,12.0,2304.0,1440.0,used,,,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3)
+10567,15300000,Apple,,,8.0,512.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10570,2500000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10576,3700000,Dell,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10607,1100000,ASUS,,,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10608,2000000,Dell,Intel Core i5-3340M,Intel Core i5-3340M,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10616,12500000,HP,Ryzen 5,Ryzen 5,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10628,4500000,HP,Intel Core i7-8750H,Intel Core i7-8750H,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10670,13000000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10691,56500000,Lenovo,Intel Core Ultra,Intel Core Ultra,32.0,1024.0,0.0,NVIDIA GeForce RTX 5070,NVIDIA GeForce RTX 5070,,,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10700,6200000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10706,3500000,HP,Intel Core i5-6200U,Intel Core i5-6200U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10718,2100000,ASUS,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10720,2800000,Lenovo,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10725,3000000,Dell,Intel Core i5-2430M,Intel Core i5-2430M,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10742,7500000,ASUS,Intel Core i5-1235U,Intel Core i5-1235U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10746,1590000,Lenovo,Intel Core i5-5200U,Intel Core i5-5200U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10747,1600000,HP,Intel Core 2 Duo,Intel Core 2 Duo,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10779,30000000,ASUS,Intel Core i5-13450HX,Intel Core i5-13450HX,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10788,2900000,Samsung,Intel Celeron,Intel Celeron,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10805,8500000,Huawei,,,16.0,512.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10806,2500000,Dell,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10814,1200000,Dell,Intel Core i7-2620M,Intel Core i7-2620M,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10897,14500000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10900,18500000,Apple,,,8.0,512.0,0.0,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10903,1000000,ASUS,Intel Core i5,Intel Core i5,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10925,54800000,ASUS,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,16.0,1024.0,0.0,NVIDIA GeForce RTX 5070,NVIDIA GeForce RTX 5070,,18.0,2560.0,1600.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+10936,4500000,Dell,Intel Core i5-7200U,Intel Core i5-7200U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10939,2150000,Apple,M1,,8.0,256.0,0.0,,,,12.0,,,used,,,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3)
+10956,9900000,Acer,AMD Ryzen 5 5600H,AMD Ryzen 5 5600H,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+10986,5900000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11014,2900000,HP,AMD,AMD,8.0,128.0,0.0,,,,15.6,,,new,,new,Máy mới (new) nhưng giá < 5.000.000 VNĐ (nghi lỗi cào giá / thiếu số 0 / giá cọc)
+11024,14200000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11029,16500000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11032,4800000,Dell,Intel Core i7,Intel Core i7,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11033,2990000,Apple,,,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11044,1000000,Dell,Intel Core i5,Intel Core i5,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11050,4500000,Apple,Apple M3,,8.0,256.0,0.0,,,,12.0,,,used,,,Lỗi chuẩn hóa CPU: có cpu_model nhưng cpu_model_normalized bị NaN (nghi nhầm mã M1/M3)
+11060,3800000,Dell,Intel Core i3-1115G4,Intel Core i3-1115G4,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11089,2700000,ASUS,Intel Core i7-4500U,Intel Core i7-4500U,,128.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11121,61299000,HP,Intel Core Ultra,Intel Core Ultra,32.0,1024.0,0.0,,,,14.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+11146,15600000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11157,3700000,Dell,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11201,3500000,Acer,Intel Core i7-7500U,Intel Core i7-7500U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11205,9500000,Microsoft,Intel Core i5,Intel Core i5,,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11246,1550000,Dell,Intel Core i5,Intel Core i5,,,,,,,14.0,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11267,1500000,Dell,Intel Core i7-6700HQ,Intel Core i7-6700HQ,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11268,1000000,Samsung,Intel Core i5,Intel Core i5,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11283,5000000,Lenovo,Intel Core i5-7300U,Intel Core i5-7300U,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11322,4600000,HP,Intel Core i3,Intel Core i3,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11340,4200000,Dell,Intel Core i7,Intel Core i7,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11342,15000000,Apple,,,8.0,512.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11352,1600000,HP,Intel Core i5-6200U,Intel Core i5-6200U,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11355,16500000,Dell,Intel Core i7-11850H,Intel Core i7-11850H,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11360,1555000,HP,Intel Core i5-7200U,Intel Core i5-7200U,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11432,55000000,ASUS,Ryzen AI,Ryzen AI,64.0,1024.0,0.0,NVIDIA GeForce RTX 4070,NVIDIA GeForce RTX 4070,,16.0,3840.0,2400.0,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+11446,15500000,Lenovo,Intel Core 7 150U,Intel Core 7 150U,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11459,4100000,Dell,,,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11490,4800000,Dell,Intel Core i5,Intel Core i5,8.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11517,1250000,Acer,,,4.0,,,,,,11.0,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11554,1000000,Dell,Intel Core i3,Intel Core i3,,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11557,5800000,Apple,,,,500.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11578,1200000,ASUS,,,4.0,64.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11580,7300000,Dell,Intel Core i5-1145G7,Intel Core i5-1145G7,16.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11593,17000000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11596,2500000,Apple,,,,1024.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11604,18700000,Apple,,,8.0,512.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11606,15990000,Apple,,,8.0,256.0,0.0,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11641,54500000,Apple,Apple M5 Pro,Apple M5 Pro,48.0,1024.0,0.0,,,,16.0,,,used,,,"Outlier giá cực cao nhóm used (> Q3+3*IQR = 49,630,000 VNĐ)"
+11656,1390000,Lenovo,Intel Core i5-5200U,Intel Core i5-5200U,4.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11672,14900000,Apple,,,8.0,256.0,0.0,,,,,,,new,,new,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11717,3600000,MSI,Intel Core i7-10750H,Intel Core i7-10750H,,,,NVIDIA GeForce GTX 1650 Ti,NVIDIA GeForce GTX 1650 Ti,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11723,13000000,Lenovo,Ryzen 7,Ryzen 7,32.0,,,,,,,,,used,,,Thiếu nghiêm trọng >= 4/6 thông số phần cứng cốt lõi
+11868,139000000,HP,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5090,NVIDIA GeForce RTX 5090,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
+11869,119000000,HP,Intel Core Ultra 9 275HX,Intel Core Ultra 9 275HX,64.0,2048.0,0.0,NVIDIA GeForce RTX 5080,NVIDIA GeForce RTX 5080,,16.0,2560.0,1600.0,new,,new,"Outlier giá cực cao nhóm new (> Q3+3*IQR = 105,990,000 VNĐ)"
