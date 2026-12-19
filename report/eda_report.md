@@ -96,7 +96,7 @@ Một dòng có thể dính nhiều luật; `severity` của dòng là mức cao
 | `new_price_too_low` | 15 | Máy mới giá dưới 5 triệu nhưng CPU không phải dòng rẻ | Giá quá thấp so với cấu hình, nhiều khả năng là giá trả góp/trả trước | note ghi CPU, RAM, SSD của dòng |
 | `price_placeholder` | 14 | Giá đúng 1.000.000đ | Là mức thấp nhất toàn bộ dữ liệu và quá tròn; 13/14 dòng là máy cũ | note ghi tình trạng, RAM, SSD |
 | `cpu_norm_lost` | 10 | Có `cpu_model` nhưng `cpu_model_normalized` bị trống | Bước chuẩn hóa không nhận ra mã nên làm mất giá trị | note ghi `cpu_model` gốc |
-| `price_low_vs_cpu_tier` | 7 | Máy mới có giá dưới ngưỡng `Q1 - 2×IQR` (trên log giá) của phân khúc CPU, đồng thời không được giải thích bởi RAM thấp hay đời chip cũ | Giá quá thấp so với phân khúc CPU và RAM thực tế (trong 7 dòng có 2 máy Ryzen 7 5700U đời cũ hơn nhóm, cần rà tay trước khi xóa) | dòng 3799, 6779 |
+| `price_low_vs_cpu_tier` | 7 | Máy mới có giá dưới ngưỡng `Q1 - 1.5×IQR` (trên log giá) của phân khúc CPU, đồng thời không được giải thích bởi RAM thấp hay đời chip cũ | Giá quá thấp so với phân khúc CPU và RAM thực tế (trong 7 dòng có 2 máy Ryzen 7 5700U đời cũ hơn nhóm, cần rà tay trước khi xóa) | dòng 3799, 6779 |
 | `high_ram_low_price` | 5 | RAM từ 32GB nhưng giá dưới 8 triệu | RAM lớn đi kèm giá thấp là mâu thuẫn | |
 | `hdd_likely_ssd` | 5 | `hdd_gb` = 512 hoặc 1280 | Ổ HDD 512GB/1280GB gần như không tồn tại, nhiều khả năng SSD bị ghi nhầm vào cột HDD | |
 
@@ -124,7 +124,7 @@ Một dòng có thể dính nhiều luật; `severity` của dòng là mức cao
 
 ### 5.4 Phát hiện bất thường giá theo phân khúc CPU
 
-Sau khi tách tên CPU thành phân khúc chuẩn `cpu_line_tier` (ví dụ `Core i5`, `Core i7`, `Core Ultra 7`, `Ryzen 7`, `Apple M3`...), với mỗi nhóm `(cpu_line_tier, condition_type)` có ít nhất 20 mẫu, ta tính ngưỡng Tukey `Q1 - 2×IQR` (`price_low_vs_cpu_tier`) và `Q3 + 2×IQR` (`price_high_vs_cpu_tier`) trên `log1p(price_vnd)`.
+Sau khi tách tên CPU thành phân khúc chuẩn `cpu_line_tier` (ví dụ `Core i5`, `Core i7`, `Core Ultra 7`, `Ryzen 7`, `Apple M3`...), với mỗi nhóm `(cpu_line_tier, condition_type)` có ít nhất 20 mẫu, ta tính ngưỡng Tukey `Q1 - 1.5×IQR` (`price_low_vs_cpu_tier`) và `Q3 + 1.5×IQR` (`price_high_vs_cpu_tier`) trên `log1p(price_vnd)`.
 
 Vì một phân khúc CPU chứa nhiều đời chip và mức RAM khác nhau, các dòng vượt ngưỡng không bị gán `error` ngay mà được đối chiếu thêm hai lớp: (1) xem giá có nằm trong ngưỡng của nhóm con `(cpu_line_tier, condition_type, ram_gb)` không, và (2) so đời chip `cpu_gen` với trung vị đời chip của nhóm đó. Kết quả phát hiện **136 dòng** (68 giá thấp, 68 giá cao; 63 máy mới, 73 máy cũ) và phân tầng rõ ràng: **7 dòng `error`** (đều là máy mới giá thấp bất thường mà RAM/đời chip không giải thích được), **71 dòng `mild`**, và **58 dòng `watch`**.
 
