@@ -1814,9 +1814,11 @@ def remove_error_rows_from_train(train, anomaly_table):
                 rows_to_remove.append(row_position)
                 break
 
-    return train.drop(
-        index=rows_to_remove
-    ).reset_index(drop=True)
+    train = train.drop(index=rows_to_remove)
+    # Bỏ máy ghi HDD 512GB/1280GB (chỉ trên train)
+    train = train[~train["hdd_gb"].isin([512, 1280])]
+
+    return train.reset_index(drop=True)
 
 
 # BƯỚC 3: SỬA CÁC GIÁ TRỊ KHÔNG HỢP LÝ
@@ -1829,7 +1831,13 @@ def fix_invalid_values(dataframe):
     # Vì chưa chắc chắn nên chuyển thành NaN để xử lý ở bước sau
     invalid_hdd_mask = dataframe["hdd_gb"].isin([512, 1280])
 
-    dataframe.loc[invalid_hdd_mask, "hdd_gb"] = np.nan
+    # Máy không có SSD: số bên HDD chính là SSD, chuyển sang
+    only_hdd_mask = invalid_hdd_mask & (dataframe["ssd_gb"] == 0)
+    dataframe.loc[only_hdd_mask, "ssd_gb"] = dataframe.loc[only_hdd_mask, "hdd_gb"]
+    dataframe.loc[only_hdd_mask, "hdd_gb"] = 0
+
+    # Máy còn lại: để trống như cũ
+    dataframe.loc[invalid_hdd_mask & ~only_hdd_mask, "hdd_gb"] = np.nan
 
     # Gộp các nhãn không phải tên hãng laptop cụ thể thành Other
     dataframe["brand"] = dataframe["brand"].replace({
@@ -1875,11 +1883,16 @@ def extract_gpu_features(dataframe):
         .fillna("")
     )
 
-    is_apple = dataframe["brand"] == "Apple"
+    is_apple = (
+        (dataframe["brand"] == "Apple")
+        & (dataframe["cpu_brand"] != "Intel")
+        & ~gpu_name.str.contains("Intel|Radeon", case=False)
+    )
+
 
     # Nhận diện các loại GPU rời
     is_discrete_gpu = gpu_name.str.contains(
-        r"RTX|GTX|GeForce|Quadro|\bMX ?\d|Radeon (?:RX|Pro)|\bRX ?\d|Arc [AB]\d",
+            r"RTX|GTX|GeForce|Quadro|\bMX ?\d|Radeon (?:RX|Pro)|Radeon 5[234]0\b|\bRX ?\d|Arc [AB]\d",
         case=False
     )
 
@@ -1970,7 +1983,7 @@ def create_features_from_raw_data(dataframe):
 def get_group_columns(column):
     """Chọn các cột dùng để chia nhóm khi điền giá trị thiếu."""
 
-    if column == "gpu_vram_gb":
+    if column in ["gpu_vram_gb", "apple_gpu_cores"]:
         return ["condition_type", "gpu_type"]
 
     return ["condition_type", "brand"]
