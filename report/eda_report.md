@@ -107,7 +107,7 @@ Một dòng có thể dính nhiều luật; `severity` của dòng là mức cao
 | `gpu_apple_core_text` | 404 | `gpu_model_normalized` ghi số nhân GPU của chip Apple (`10 nhân GPU`, `GPU 10 lõi`...) thay vì tên GPU | Cột không phân biệt được GPU; nhưng số nhân là thông tin hữu ích nếu tách ra cột riêng | dòng 3814 |
 | `cpu_missing_brand` | 321 | CPU thiếu tên hãng (`Ultra 5 225H`, `i5-13420H`, `Ryzen 7...`) | Ý nghĩa rõ nhưng khi mã hóa, `Ultra 5 225H` và `Intel Core Ultra 5 225H` thành hai giá trị khác nhau; note ghi sẵn cách viết đúng | dòng 25, dòng 39 |
 | `sparse_row` | 141 | Thiếu đúng 4/6 trường cấu hình chính | Ít thông tin nhưng chưa vô dụng; xử lý bằng cờ missing | |
-| `price_low_vs_cpu_tier` / `price_high_vs_cpu_tier` | 71 | Giá lệch ngoài ngưỡng 2×IQR (trên log giá) của phân khúc CPU (34 máy mới, 37 máy cũ) nhưng có thể giải thích một phần bởi cấu hình phụ, tình trạng máy cũ hoặc giá trần cao | Không đủ cơ sở kết luận sai giá; nên giữ khi huấn luyện và theo dõi residual để kiểm tra thêm | note ghi rõ ngưỡng nhóm CPU và đối chiếu RAM/đời chip |
+| `price_low_vs_cpu_tier` / `price_high_vs_cpu_tier` | 71 | Giá lệch ngoài ngưỡng 1.5×IQR (trên log giá) của phân khúc CPU (34 máy mới, 37 máy cũ) nhưng có thể giải thích một phần bởi cấu hình phụ, tình trạng máy cũ hoặc giá trần cao | Không đủ cơ sở kết luận sai giá; nên giữ khi huấn luyện và theo dõi residual để kiểm tra thêm | note ghi rõ ngưỡng nhóm CPU và đối chiếu RAM/đời chip |
 | `ssd_nonstandard` | 34 | Dung lượng SSD lẻ (264, 528, 640, 1040, 4608...) | Nhiều giá trị là tổng hai ổ hoặc ổ cộng bộ nhớ đệm (528 = 512 + 16; 640 = 512 + 128; 4608 = 4096 + 512); note ghi cách giải thích | dòng 3814: 520GB |
 | `brand_label_issue` | 6 | `brand` là `intel` (1 dòng) hoặc `Hãng khác` (5 dòng) | `intel` là hãng CPU chứ không phải hãng laptop | dòng 4323 |
 
@@ -124,7 +124,7 @@ Một dòng có thể dính nhiều luật; `severity` của dòng là mức cao
 
 ### 5.4 Phát hiện bất thường giá theo phân khúc CPU
 
-Sau khi tách tên CPU thành phân khúc chuẩn `cpu_line_tier` (ví dụ `Core i5`, `Core i7`, `Core Ultra 7`, `Ryzen 7`, `Apple M3`...), với mỗi nhóm `(cpu_line_tier, condition_type)` có ít nhất 20 mẫu, ta tính ngưỡng Tukey `Q1 - 1.5×IQR` (`price_low_vs_cpu_tier`) và `Q3 + 1.5×IQR` (`price_high_vs_cpu_tier`) trên `log1p(price_vnd)`.
+Sau khi tách tên CPU thành phân khúc chuẩn `cpu_line_tier` (ví dụ `Core i5`, `Core i7`, `Core Ultra 7`, `Ryzen 7`, `Apple M3`...), với mỗi nhóm `(cpu_line_tier, condition_type)` có ít nhất 8 mẫu, ta tính ngưỡng Tukey `Q1 - 1.5×IQR` (`price_low_vs_cpu_tier`) và `Q3 + 1.5×IQR` (`price_high_vs_cpu_tier`) trên `log1p(price_vnd)`.
 
 Vì một phân khúc CPU chứa nhiều đời chip và mức RAM khác nhau, các dòng vượt ngưỡng không bị gán `error` ngay mà được đối chiếu thêm hai lớp: (1) xem giá có nằm trong ngưỡng của nhóm con `(cpu_line_tier, condition_type, ram_gb)` không, và (2) so đời chip `cpu_gen` với trung vị đời chip của nhóm đó. Kết quả phát hiện **136 dòng** (68 giá thấp, 68 giá cao; 63 máy mới, 73 máy cũ) và phân tầng rõ ràng: **7 dòng `error`** (đều là máy mới giá thấp bất thường mà RAM/đời chip không giải thích được), **71 dòng `mild`**, và **58 dòng `watch`**.
 
@@ -281,7 +281,7 @@ Từ 1.063 chuỗi CPU thô, việc tách thành `cpu_line_tier`, `cpu_power_cla
 
 ## 10. Hạn chế và những điều chưa chắc chắn
 
-- Các luật bất thường là heuristic. Ngưỡng 2×IQR (toàn cục và theo từng phân khúc CPU), danh sách dung lượng SSD "phổ biến", từ khóa CPU/GPU đều là lựa chọn có lý do nhưng không phải chân lý; nên rà thử một mẫu trước khi xóa hàng loạt.
+- Các luật bất thường là heuristic. Ngưỡng 1.5×IQR (toàn cục và theo từng phân khúc CPU), danh sách dung lượng SSD "phổ biến", từ khóa CPU/GPU đều là lựa chọn có lý do nhưng không phải chân lý; nên rà thử một mẫu trước khi xóa hàng loạt.
 - Một số giải thích mình suy luận chứ chưa kiểm chứng với nguồn crawl: `AI Đề xuất` là nhãn giao diện web; `RTX 6144` là VRAM bị nhầm; lỗi CPU `:` xuất hiện ở bước crawl (điều này kiểm chứng được vì `cpu_model` gốc cũng có dấu `:`).
 - 260 dòng trùng chưa chắc là lỗi vì dữ liệu không có id hay link.
 - Cách đánh số thế hệ AMD Ryzen thay đổi theo đời (7000/8000/AI 300) không tuyến tính hoàn toàn như Intel `Core i`, nên cần giữ `cpu_line_gen` dưới dạng kết hợp dòng + đời thay vì coi `cpu_gen` là một trục số chung cho mọi hãng.
